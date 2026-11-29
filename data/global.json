@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T10:00:26+08:00",
+  "generatedAt": "2026-11-30T01:13:36+08:00",
   "macro": {
     "us2y": {
       "value": 4.69,
@@ -89,45 +89,27 @@
       "asOf": "2026-10",
       "source": "U.S. BLS",
       "state": "official_monthly"
-    },
-    "brent": {
-      "value": 91.8,
-      "display": "$91.80",
-      "change": "+0.66%",
-      "asOf": "2026-11-24",
-      "source": "U.S. EIA via FRED DCOILBRENTEU",
-      "state": "official_secondary"
-    },
-    "wti": {
-      "value": 82.24,
-      "display": "$82.24",
-      "change": "+1.01%",
-      "asOf": "2026-11-24",
-      "source": "U.S. EIA via FRED DCOILWTICO",
-      "state": "official_secondary"
     }
   },
   "equity": {
     "sp500": {
-      "value": 7182.78,
-      "display": "7,182.78",
-      "change": "-0.25%",
-      "asOf": "2026-11-25",
-      "source": "FRED SP500",
-      "state": "official_secondary"
+      "display": "N/A",
+      "change": "",
+      "asOf": "N/A",
+      "source": "S&P 500",
+      "state": "authorization_required"
     },
     "nasdaq": {
-      "value": 23585.8,
-      "display": "23,585.80",
-      "change": "-0.62%",
-      "asOf": "2026-11-25",
-      "source": "FRED NASDAQCOM",
-      "state": "official_secondary"
+      "display": "N/A",
+      "change": "",
+      "asOf": "N/A",
+      "source": "Nasdaq Composite",
+      "state": "authorization_required"
     },
     "sox": {
       "value": 9186.71,
       "display": "9,186.71",
-      "change": "+0.00%",
+      "change": "+4.69%",
       "asOf": "2026-11-27",
       "source": "Nasdaq Global Indexes (SOX)",
       "state": "official"
@@ -219,71 +201,7 @@
       "transmission": "主要透過美債殖利率、美元與科技股估值影響台股。"
     }
   ],
-  "events": [
-    {
-      "source": "U.S. BLS",
-      "title": "Job Openings and Labor Turnover Survey",
-      "scheduledAt": "2026-12-01T23:00+08:00",
-      "category": "就業",
-      "impact": 4,
-      "watch": "職缺與勞動需求是否持續過熱。",
-      "link": "https://www.bls.gov/schedule/"
-    },
-    {
-      "source": "U.S. BLS",
-      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
-      "scheduledAt": "2026-12-02T23:00+08:00",
-      "category": "官方事件",
-      "impact": 3,
-      "watch": "觀察利率、美元與風險偏好的實際反應。",
-      "link": "https://www.bls.gov/schedule/"
-    },
-    {
-      "source": "U.S. BLS",
-      "title": "County Employment and Wages",
-      "scheduledAt": "2026-12-02T23:00+08:00",
-      "category": "官方事件",
-      "impact": 3,
-      "watch": "觀察利率、美元與風險偏好的實際反應。",
-      "link": "https://www.bls.gov/schedule/"
-    },
-    {
-      "source": "U.S. BLS",
-      "title": "Employment Situation",
-      "scheduledAt": "2026-12-04T21:30+08:00",
-      "category": "就業",
-      "impact": 5,
-      "watch": "非農、失業率、平均時薪與Fed定價。",
-      "link": "https://www.bls.gov/schedule/"
-    },
-    {
-      "source": "U.S. BLS",
-      "title": "Productivity and Costs",
-      "scheduledAt": "2026-12-08T21:30+08:00",
-      "category": "官方事件",
-      "impact": 3,
-      "watch": "觀察利率、美元與風險偏好的實際反應。",
-      "link": "https://www.bls.gov/schedule/"
-    },
-    {
-      "source": "U.S. BLS",
-      "title": "Consumer Price Index",
-      "scheduledAt": "2026-12-10T21:30+08:00",
-      "category": "通膨",
-      "impact": 5,
-      "watch": "Core CPI、服務通膨與美債殖利率反應。",
-      "link": "https://www.bls.gov/schedule/"
-    },
-    {
-      "source": "U.S. BLS",
-      "title": "Real Earnings",
-      "scheduledAt": "2026-12-10T21:30+08:00",
-      "category": "官方事件",
-      "impact": 3,
-      "watch": "觀察利率、美元與風險偏好的實際反應。",
-      "link": "https://www.bls.gov/schedule/"
-    }
-  ],
+  "events": [],
   "reaction": {
     "label": "跨資產訊號分歧",
     "tone": "neutral",
@@ -335,37 +253,49 @@
     {
       "name": "Federal Reserve monetary-policy RSS",
       "status": "ok",
-      "asOf": "2026-11-28T10:00:27+08:00"
-    },
-    {
-      "name": "U.S. BLS RSS",
-      "status": "ok",
-      "asOf": "2026-11-28T10:00:28+08:00"
-    },
-    {
-      "name": "U.S. BLS official release calendar",
-      "status": "ok",
-      "asOf": "2026-11-28T10:00:28+08:00"
+      "asOf": "2026-11-30T01:13:38+08:00"
     },
     {
       "name": "Federal Reserve FOMC calendar",
       "status": "ok",
-      "asOf": "2026-11-28T10:00:28+08:00"
-    },
-    {
-      "name": "FRED EIA crude-oil fallback V2.2.1",
-      "status": "ok",
-      "asOf": "2026-11-24",
-      "detail": "Brent 2026-11-24; WTI 2026-11-24"
+      "asOf": "2026-11-30T01:13:38+08:00"
     },
     {
       "name": "Federal Reserve FOMC calendar V2.2.1",
       "status": "error",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-30",
       "detail": "FOMC events removed because the official current-year section could not be validated"
     }
   ],
   "errors": [
+    {
+      "source": "U.S. EIA crude spot prices",
+      "message": "EIA daily date headers not recognized"
+    },
+    {
+      "source": "U.S. BLS RSS",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "U.S. BLS release calendar",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "FRED Brent fallback",
+      "message": "The read operation timed out"
+    },
+    {
+      "source": "FRED WTI fallback",
+      "message": "The read operation timed out"
+    },
+    {
+      "source": "FRED sp500 fallback",
+      "message": "The read operation timed out"
+    },
+    {
+      "source": "FRED nasdaq fallback",
+      "message": "The read operation timed out"
+    },
     {
       "source": "Federal Reserve FOMC calendar repair",
       "message": "no validated current-year FOMC section (expected 6-10 meetings)"
@@ -376,7 +306,7 @@
     "note": "V2.2.1 single-series recent-window fallback. Set FRED_EQUITY_FALLBACK=NO to keep S&P/Nasdaq as N/A."
   },
   "v221": {
-    "repairedAt": "2026-11-28T10:00:30+08:00",
+    "repairedAt": "2026-11-30T01:19:24+08:00",
     "version": "2.2.1"
   }
 }
