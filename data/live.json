@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T12:33:23+08:00",
+  "generatedAt": "2026-11-30T17:39:40+08:00",
   "runKind": "intraday",
-  "marketPhase": "盤中",
-  "nextExpected": "下一個排程約 34 分鐘後",
+  "marketPhase": "盤後",
+  "nextExpected": "下一個排程約 38 分鐘後",
   "intradayFeed": {
     "state": "not_configured",
     "label": "授權盤中資料源尚未設定",
@@ -19,9 +19,9 @@
     },
     "otc": {
       "value": "285.77",
-      "change": "-1.40%",
+      "change": "-1.40% · 本次抓取未更新",
       "asOf": "2026-11-27",
-      "state": "official_close",
+      "state": "stale",
       "source": "TPEx"
     },
     "turnover": {
@@ -32,16 +32,16 @@
       "source": "TWSE"
     },
     "breadth": {
-      "value": "700↑ / 1075↓",
-      "change": "平盤 173",
+      "value": "438↑ / 551↓",
+      "change": "平盤 97",
       "asOf": "2026-11-27",
       "state": "official_close",
-      "source": "TWSE/TPEx 股票"
+      "source": "TWSE 股票"
     },
     "usdTwd": {
-      "value": "32.935",
+      "value": "32.946",
       "change": "",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "state": "official_daily",
       "source": "CBC"
     },
@@ -76,7 +76,7 @@
     },
     "margin": {
       "value": "上市 4,301.72 億",
-      "change": "上櫃 1,863,255 張 · 本次抓取未更新",
+      "change": "上櫃 1,863,255 張 · 本次抓取未更新 · 本次抓取未更新",
       "asOf": "2026-11-27",
       "state": "stale",
       "source": "TWSE / TPEx（不同單位）"
@@ -150,7 +150,12 @@
       "source": "TWSE TWT93U"
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "TPEx daily trading index",
+      "message": "OpenAPI: TPEx OpenAPI latest date 2026-11-30 is not same-day target 2026-11-27; fallback: fetch failed: https://wwwov.tpex.org.tw/web/stock/aftertrading/daily_trading_index/st41_result.php?l=zh-tw&d=115%2F11&o=json: <urlopen error [Errno -2] Name or service not known>"
+    }
+  ],
   "sourceStatus": [
     {
       "name": "TWSE MI_INDEX",
@@ -172,20 +177,20 @@
     },
     {
       "name": "TPEx daily trading index",
-      "state": "ok",
-      "asOf": "2026-11-27",
-      "detail": "OpenAPI"
+      "state": "error",
+      "asOf": "",
+      "detail": "OpenAPI: TPEx OpenAPI latest date 2026-11-30 is not same-day target 2026-11-27; fallback: fetch failed: https://wwwov.tpex.org.tw/web/stock/aftertrading/daily_trading_index/st41_result.php?l=zh-tw&d=115%2F11&o=json: <urlopen error [Errno -2] Name or service no"
     },
     {
       "name": "TPEx market highlight",
       "state": "ok",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "detail": "OpenAPI close-quotes derived stock breadth"
     },
     {
       "name": "CBC USD/TWD",
       "state": "ok",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "detail": "CBC latest daily closing-rate page"
     },
     {
@@ -232,21 +237,15 @@
     }
   ],
   "risk": {
-    "score": 35.9,
+    "score": 37.4,
     "label": "偏空",
-    "confidence": 78,
+    "confidence": 66,
     "components": [
       {
         "name": "TAIEX",
         "score": 54.8,
         "weight": 18,
         "reason": "收盤 +0.40%"
-      },
-      {
-        "name": "櫃買",
-        "score": 36.0,
-        "weight": 12,
-        "reason": "收盤 -1.40%"
       },
       {
         "name": "臺指期",
@@ -256,9 +255,9 @@
       },
       {
         "name": "市場廣度",
-        "score": 39.4,
+        "score": 44.3,
         "weight": 20,
-        "reason": "上漲比 39.4%"
+        "reason": "上漲比 44.3%"
       },
       {
         "name": "外資TX",
@@ -277,20 +276,20 @@
       {
         "name": "市場廣度",
         "direction": "negative",
-        "reason": "上漲比 39.4%",
-        "score": 39.4
-      },
-      {
-        "name": "櫃買",
-        "direction": "negative",
-        "reason": "收盤 -1.40%",
-        "score": 36.0
+        "reason": "上漲比 44.3%",
+        "score": 44.3
       },
       {
         "name": "TAIEX",
         "direction": "neutral",
         "reason": "收盤 +0.40%",
         "score": 54.8
+      },
+      {
+        "name": "臺指期",
+        "direction": "neutral",
+        "reason": "TX -0.33%",
+        "score": 46.7
       }
     ],
     "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
@@ -371,7 +370,7 @@
     }
   ],
   "v22": {
-    "enrichedAt": "2026-11-30T12:40:28+08:00",
+    "enrichedAt": "2026-11-30T17:46:39+08:00",
     "version": "2.2.1"
   }
 }
