@@ -1,26 +1,30 @@
 {
-  "generatedAt": "2026-12-01T04:23:37+08:00",
+  "generatedAt": "2026-12-01T15:28:50+08:00",
   "mode": "afterhours",
   "status": "degraded",
-  "liveGeneratedAt": "2026-12-01T04:15:51+08:00",
-  "globalGeneratedAt": "2026-12-01T04:16:58+08:00",
-  "briefGeneratedAt": "2026-12-01T04:15:51+08:00",
-  "sourceWarningCount": 11,
+  "liveGeneratedAt": "2026-12-01T15:21:05+08:00",
+  "globalGeneratedAt": "2026-12-01T15:22:53+08:00",
+  "briefGeneratedAt": "2026-12-01T15:21:05+08:00",
+  "sourceWarningCount": 17,
   "staleMetrics": [
-    "otc"
+    "otc",
+    "breadth",
+    "foreignSpot"
   ],
   "missingMetrics": [],
   "warnings": [
-    "margin 日期 2026-11-30 晚於市場基準日 2026-11-27。",
-    "目前資料的市場基準日為 2026-11-27，早於本次產生日期 2026-11-30。可能為休市、官方資料尚未更新，或市場資料仍停留在上一交易日。",
-    "資料延遲指標：otc",
-    "台股資料來源警告：{'source': 'TPEx daily trading index', 'message': 'OpenAPI: TPEx OpenAPI latest date 2026-11-30 is not same-day target 2026-11-27; fallback: fetch failed: https://wwwov.tpex.org.tw/web/stock/aftertrading/daily_trading_index/st41_result.php?l=zh-tw&d=115%2F11&o=json: <urlopen error [Errno -2] Name or service not known>'}",
+    "otc 資料為 T-1；目前=2026-11-27，市場基準=2026-11-30。",
+    "breadth 資料為 T-1；目前=2026-11-27，市場基準=2026-11-30。",
+    "foreignSpot 資料為 T-1；目前=2026-11-27，市場基準=2026-11-30。",
+    "目前資料的市場基準日為 2026-11-30，早於本次產生日期 2026-12-01。可能為休市、官方資料尚未更新，或市場資料仍停留在上一交易日。",
+    "資料延遲指標：otc, breadth, foreignSpot",
+    "台股資料來源警告：{'source': 'TWSE stock breadth', 'message': 'Remote end closed connection without response'}；{'source': 'TPEx daily trading index', 'message': 'OpenAPI: TPEx OpenAPI latest date 2026-12-01 is not same-day target 2026-11-30; fallback: fetch failed: https://wwwov.tpex.org.tw/web/stock/aftertrading/daily_trading_index/st41_result.php?l=zh-tw&d=115%2F11&o=json: <urlopen error [Errno -2] Name or service not known>'}；{'source': 'TWSE BFI82U', 'message': 'JSON: Remote end closed connection without response; CSV: Remote end closed connection without response'}；{'source': 'TWSE margin market total', 'message': 'Remote end closed connection without response'}；{'source': 'TWSE V2.2.1 institutional totals', 'message': 'Remote end closed connection without response'}",
     "全球資料來源警告：{'source': 'U.S. EIA crude spot prices', 'message': 'EIA daily date headers not recognized'}；{'source': 'U.S. BLS RSS', 'message': 'HTTP Error 403: Forbidden'}；{'source': 'U.S. BLS release calendar', 'message': 'HTTP Error 403: Forbidden'}；{'source': 'FRED Brent fallback', 'message': 'The read operation timed out'}；{'source': 'FRED WTI fallback', 'message': 'The read operation timed out'}；{'source': 'FRED sp500 fallback', 'message': 'The read operation timed out'}；{'source': 'FRED nasdaq fallback', 'message': 'The read operation timed out'}；{'source': 'Federal Reserve FOMC calendar repair', 'message': 'no validated current-year FOMC section (expected 6-10 meetings)'}"
   ],
   "liveValidation": {
     "status": "degraded",
-    "taiexAsOf": "2026-11-27",
-    "turnoverAsOf": "2026-11-27",
+    "taiexAsOf": "2026-11-30",
+    "turnoverAsOf": "2026-11-30",
     "turnoverFreshness": "fresh",
     "turnoverFreshnessMessage": "TAIEX 與成交金額為同一交易日。"
   },
