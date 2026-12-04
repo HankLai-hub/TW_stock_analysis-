@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T23:53:14+08:00",
+  "generatedAt": "2026-12-04T09:16:48+08:00",
   "runKind": "afterhours",
-  "marketPhase": "盤後",
-  "nextExpected": "下一個夜間排程依 GitHub Actions 時程",
+  "marketPhase": "盤中",
+  "nextExpected": "下一個排程約 51 分鐘後",
   "intradayFeed": {
     "state": "not_configured",
     "label": "盤中授權資料源尚未設定",
@@ -46,9 +46,9 @@
       "source": "CBC"
     },
     "tx": {
-      "value": "41,159",
-      "change": "-0.91%",
-      "asOf": "2026-12-02",
+      "value": "41,999",
+      "change": "+2.15%",
+      "asOf": "2026-12-03",
       "state": "official_close",
       "source": "TAIFEX"
     },
@@ -61,17 +61,17 @@
       "rawValueYi": 343.7684
     },
     "foreignTx": {
-      "value": "-108,075 口",
-      "change": "多 7,260 / 空 115,335",
-      "asOf": "2026-12-02",
+      "value": "-106,688 口",
+      "change": "多 7,650 / 空 114,338",
+      "asOf": "2026-12-03",
       "state": "official_afterhours",
       "source": "TAIFEX"
     },
     "putCall": {
       "value": "成交 97.32%",
-      "change": "OI 57.11%",
+      "change": "OI 57.11% · 本次抓取未更新",
       "asOf": "2026-12-02",
-      "state": "official_afterhours",
+      "state": "stale",
       "source": "TAIFEX"
     },
     "margin": {
@@ -150,43 +150,30 @@
       "source": "TWSE TWT93U"
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "TAIFEX Put/Call",
+      "message": "invalid JSON from https://openapi.taifex.com.tw/v1/PutCallRatio: Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
   "sourceStatus": [
     {
       "name": "TWSE MI_INDEX",
       "state": "ok",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "detail": ""
     },
     {
       "name": "TWSE turnover",
       "state": "ok",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "detail": ""
     },
     {
       "name": "TWSE stock breadth",
       "state": "ok",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "detail": ""
-    },
-    {
-      "name": "TWSE same-day TAIEX",
-      "state": "ok",
-      "asOf": "2026-12-03",
-      "detail": "date-targeted official RWD"
-    },
-    {
-      "name": "TWSE same-day breadth",
-      "state": "ok",
-      "asOf": "2026-12-03",
-      "detail": "date-targeted official RWD"
-    },
-    {
-      "name": "TWSE same-day turnover",
-      "state": "ok",
-      "asOf": "2026-12-03",
-      "detail": "date-targeted official RWD"
     },
     {
       "name": "TPEx daily trading index",
@@ -209,19 +196,19 @@
     {
       "name": "TAIFEX institutional TX",
       "state": "ok",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "detail": "OpenAPI"
     },
     {
       "name": "TAIFEX Put/Call",
-      "state": "ok",
-      "asOf": "2026-12-02",
-      "detail": ""
+      "state": "error",
+      "asOf": "",
+      "detail": "invalid JSON from https://openapi.taifex.com.tw/v1/PutCallRatio: Expecting value: line 1 column 1 (char 0)"
     },
     {
       "name": "TAIFEX TX daily",
       "state": "ok",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "detail": ""
     },
     {
@@ -241,18 +228,6 @@
       "state": "ok",
       "asOf": "2026-12-03",
       "detail": "OpenAPI per-security financing balance; official unit 張"
-    },
-    {
-      "name": "TWSE same-day BFI82U",
-      "state": "ok",
-      "asOf": "2026-12-03",
-      "detail": "date-targeted official RWD"
-    },
-    {
-      "name": "TWSE same-day margin",
-      "state": "ok",
-      "asOf": "2026-12-03",
-      "detail": "date-targeted official CSV"
     },
     {
       "name": "TWSE V2.2.1 institutional totals",
@@ -280,9 +255,9 @@
     }
   ],
   "risk": {
-    "score": 78.8,
-    "label": "Risk-On",
-    "confidence": 72,
+    "score": 65.2,
+    "label": "偏多",
+    "confidence": 100,
     "components": [
       {
         "name": "TAIEX",
@@ -297,6 +272,12 @@
         "reason": "收盤 +4.50%"
       },
       {
+        "name": "臺指期",
+        "score": 71.5,
+        "weight": 10,
+        "reason": "TX +2.15%"
+      },
+      {
         "name": "市場廣度",
         "score": 86.9,
         "weight": 20,
@@ -307,9 +288,21 @@
         "score": 67.2,
         "weight": 22,
         "reason": "+344 億"
+      },
+      {
+        "name": "外資TX",
+        "score": 7.3,
+        "weight": 18,
+        "reason": "-106,688 口"
       }
     ],
     "drivers": [
+      {
+        "name": "外資TX",
+        "direction": "negative",
+        "reason": "-106,688 口",
+        "score": 7.3
+      },
       {
         "name": "市場廣度",
         "direction": "positive",
@@ -327,12 +320,6 @@
         "direction": "positive",
         "reason": "收盤 +1.92%",
         "score": 73.0
-      },
-      {
-        "name": "外資現貨",
-        "direction": "positive",
-        "reason": "+344 億",
-        "score": 67.2
       }
     ],
     "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
@@ -413,7 +400,7 @@
     }
   ],
   "v22": {
-    "enrichedAt": "2026-12-03T23:59:34+08:00",
+    "enrichedAt": "2026-12-04T09:23:33+08:00",
     "version": "2.2.1"
   }
 }
