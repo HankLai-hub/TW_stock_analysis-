@@ -1,27 +1,23 @@
 {
-  "generatedAt": "2026-12-10T03:25:08+08:00",
+  "generatedAt": "2026-12-10T06:34:30+08:00",
   "mode": "afterhours",
   "status": "degraded",
-  "liveGeneratedAt": "2026-12-10T03:18:49+08:00",
-  "globalGeneratedAt": "2026-12-10T03:19:12+08:00",
-  "briefGeneratedAt": "2026-12-10T03:18:49+08:00",
-  "sourceWarningCount": 12,
-  "staleMetrics": [
-    "otc"
-  ],
+  "liveGeneratedAt": "2026-12-10T06:28:10+08:00",
+  "globalGeneratedAt": "2026-12-10T06:28:33+08:00",
+  "briefGeneratedAt": "2026-12-10T06:28:10+08:00",
+  "sourceWarningCount": 11,
+  "staleMetrics": [],
   "missingMetrics": [],
   "warnings": [
-    "otc 日期 2026-12-09 晚於市場基準日 2026-12-08。",
-    "margin 日期 2026-12-09 晚於市場基準日 2026-12-08。",
-    "目前資料的市場基準日為 2026-12-08，早於本次產生日期 2026-12-09。可能為休市、官方資料尚未更新，或市場資料仍停留在上一交易日。",
-    "資料延遲指標：otc",
-    "台股資料來源警告：{'source': 'TPEx daily trading index', 'message': 'OpenAPI: TPEx OpenAPI latest date 2026-12-09 is not same-day target 2026-12-08; fallback: fetch failed: https://wwwov.tpex.org.tw/web/stock/aftertrading/daily_trading_index/st41_result.php?l=zh-tw&d=115%2F12&o=json: <urlopen error [Errno -2] Name or service not known>'}",
+    "tx 資料為 T-1；目前=2026-12-08，市場基準=2026-12-09。",
+    "foreignTx 資料為 T-1；目前=2026-12-08，市場基準=2026-12-09。",
+    "putCall 資料為 T-1；目前=2026-12-08，市場基準=2026-12-09。",
     "全球資料來源警告：{'source': 'U.S. EIA crude spot prices', 'message': 'EIA daily date headers not recognized'}；{'source': 'U.S. BLS RSS', 'message': 'HTTP Error 403: Forbidden'}；{'source': 'U.S. BLS release calendar', 'message': 'HTTP Error 403: Forbidden'}；{'source': 'FRED Brent fallback', 'message': 'The read operation timed out'}；{'source': 'FRED WTI fallback', 'message': 'The read operation timed out'}；{'source': 'FRED sp500 fallback', 'message': 'The read operation timed out'}；{'source': 'FRED nasdaq fallback', 'message': 'The read operation timed out'}；{'source': 'Federal Reserve FOMC calendar repair', 'message': 'no validated current-year FOMC section (expected 6-10 meetings)'}"
   ],
   "liveValidation": {
     "status": "degraded",
-    "taiexAsOf": "2026-12-08",
-    "turnoverAsOf": "2026-12-08",
+    "taiexAsOf": "2026-12-09",
+    "turnoverAsOf": "2026-12-09",
     "turnoverFreshness": "fresh",
     "turnoverFreshnessMessage": "TAIEX 與成交金額為同一交易日。"
   },
