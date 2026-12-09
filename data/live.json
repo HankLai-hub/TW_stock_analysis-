@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:30:25+08:00",
-  "runKind": "intraday",
-  "marketPhase": "盤後",
-  "nextExpected": "下一個排程約 47 分鐘後",
+  "generatedAt": "2026-12-10T03:18:49+08:00",
+  "runKind": "afterhours",
+  "marketPhase": "海外時段",
+  "nextExpected": "下一個排程約 5 小時 49 分鐘後",
   "intradayFeed": {
     "state": "not_configured",
-    "label": "授權盤中資料源尚未設定",
-    "note": "目前公開網站只顯示可驗證的官方盤後／日資料。"
+    "label": "盤中授權資料源尚未設定",
+    "note": "自動排程會每小時執行，但公開網站的盤中即時／延遲行情應使用具有重新散布權限的資料源。未設定前，盤中價位不以非授權抓取方式補值。"
   },
   "metrics": {
     "taiex": {
@@ -19,7 +19,7 @@
     },
     "otc": {
       "value": "302.13",
-      "change": "-0.74% · 本次抓取未更新",
+      "change": "-0.74% · 本次抓取未更新 · 本次抓取未更新",
       "asOf": "2026-12-09",
       "state": "stale",
       "source": "TPEx"
@@ -75,10 +75,10 @@
       "source": "TAIFEX"
     },
     "margin": {
-      "value": "上市 4,290.95 億",
-      "change": "上櫃 1,891,089 張 · 本次抓取未更新",
-      "asOf": "2026-12-08",
-      "state": "stale",
+      "value": "上市 4,292.00 億",
+      "change": "上櫃 1,903,331 張",
+      "asOf": "2026-12-09",
+      "state": "official_afterhours",
       "source": "TWSE / TPEx（不同單位）"
     },
     "foreignSpotOfficial": {
@@ -212,6 +212,24 @@
       "detail": ""
     },
     {
+      "name": "TWSE BFI82U",
+      "state": "ok",
+      "asOf": "2026-12-09",
+      "detail": "official JSON"
+    },
+    {
+      "name": "TWSE margin market total",
+      "state": "ok",
+      "asOf": "2026-12-09",
+      "detail": "融資金額(仟元)→億元"
+    },
+    {
+      "name": "TPEx margin",
+      "state": "ok",
+      "asOf": "2026-12-09",
+      "detail": "OpenAPI per-security financing balance; official unit 張"
+    },
+    {
       "name": "TWSE V2.2.1 institutional totals",
       "state": "ok",
       "asOf": "2026-12-08",
@@ -237,9 +255,9 @@
     }
   ],
   "risk": {
-    "score": 49.5,
+    "score": 45.2,
     "label": "Neutral",
-    "confidence": 66,
+    "confidence": 88,
     "components": [
       {
         "name": "TAIEX",
@@ -258,6 +276,12 @@
         "score": 78.8,
         "weight": 20,
         "reason": "上漲比 78.8%"
+      },
+      {
+        "name": "外資現貨",
+        "score": 32.1,
+        "weight": 22,
+        "reason": "-357 億"
       },
       {
         "name": "外資TX",
@@ -280,16 +304,16 @@
         "score": 78.8
       },
       {
+        "name": "外資現貨",
+        "direction": "negative",
+        "reason": "-357 億",
+        "score": 32.1
+      },
+      {
         "name": "TAIEX",
         "direction": "neutral",
         "reason": "收盤 +0.23%",
         "score": 52.8
-      },
-      {
-        "name": "臺指期",
-        "direction": "neutral",
-        "reason": "TX +0.41%",
-        "score": 54.1
       }
     ],
     "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
@@ -360,7 +384,7 @@
     }
   ],
   "v22": {
-    "enrichedAt": "2026-12-09T20:37:58+08:00",
+    "enrichedAt": "2026-12-10T03:25:04+08:00",
     "version": "2.2.1"
   }
 }
