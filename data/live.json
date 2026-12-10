@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:53:30+08:00",
+  "generatedAt": "2026-12-10T22:39:48+08:00",
   "runKind": "afterhours",
   "marketPhase": "盤後",
-  "nextExpected": "下一個排程約 2 小時 24 分鐘後",
+  "nextExpected": "下一個夜間排程依 GitHub Actions 時程",
   "intradayFeed": {
     "state": "not_configured",
     "label": "盤中授權資料源尚未設定",
@@ -75,9 +75,9 @@
       "source": "TAIFEX"
     },
     "margin": {
-      "value": "上市 4,292.00 億",
-      "change": "上櫃 1,903,331 張",
-      "asOf": "2026-12-09",
+      "value": "上市 4,334.03 億",
+      "change": "上櫃 1,905,679 張",
+      "asOf": "2026-12-10",
       "state": "official_afterhours",
       "source": "TWSE / TPEx（不同單位）"
     },
@@ -90,20 +90,20 @@
       "rawValueYi": -82.9782
     },
     "trustSpot": {
-      "value": "+12.64 億",
+      "value": "+18.43 億",
       "change": "上市市場",
       "asOf": "2026-12-10",
       "state": "official_afterhours",
       "source": "TWSE BFI82U",
-      "rawValueYi": 12.6405
+      "rawValueYi": 18.4259
     },
     "investmentTrust": {
-      "value": "+12.64 億",
+      "value": "+18.43 億",
       "change": "上市市場",
       "asOf": "2026-12-10",
       "state": "official_afterhours",
       "source": "TWSE BFI82U",
-      "rawValueYi": 12.6405
+      "rawValueYi": 18.4259
     },
     "dealerSpot": {
       "value": "-4.59 億",
@@ -134,6 +134,20 @@
       "asOf": "2026-12-10",
       "state": "official_afterhours",
       "source": "TWSE BFI82U"
+    },
+    "shortBalance": {
+      "value": "198,538 張",
+      "change": "較前日 +11,240 張",
+      "asOf": "2026-12-10",
+      "state": "official_afterhours",
+      "source": "TWSE MI_MARGN"
+    },
+    "borrowShortBalance": {
+      "value": "127.00 億股",
+      "change": "1071 檔加總；單位為股",
+      "asOf": "2026-12-10",
+      "state": "official_afterhours",
+      "source": "TWSE TWT93U"
     }
   },
   "errors": [],
@@ -219,13 +233,13 @@
     {
       "name": "TWSE margin market total",
       "state": "ok",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "detail": "融資金額(仟元)→億元"
     },
     {
       "name": "TPEx margin",
       "state": "ok",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "detail": "OpenAPI per-security financing balance; official unit 張"
     },
     {
@@ -236,9 +250,9 @@
     },
     {
       "name": "TWSE same-day margin",
-      "state": "pending",
-      "asOf": "",
-      "detail": "MI_MARGN returned unknown, expected 2026-12-10"
+      "state": "ok",
+      "asOf": "2026-12-10",
+      "detail": "date-targeted official CSV"
     },
     {
       "name": "TWSE V2.2.1 institutional totals",
@@ -248,15 +262,15 @@
     },
     {
       "name": "TWSE V2.2.1 short balance",
-      "state": "error",
+      "state": "ok",
       "asOf": "2026-12-10",
-      "detail": "TWSE market short-balance row not found"
+      "detail": "MI_MARGN market total"
     },
     {
       "name": "TWSE V2.2.1 securities-lending short balance",
-      "state": "error",
+      "state": "ok",
       "asOf": "2026-12-10",
-      "detail": "TWT93U rows/columns not recognized"
+      "detail": "TWT93U per-security balances summed in shares"
     },
     {
       "name": "TWSE V2.2.1 sector strength",
@@ -327,7 +341,7 @@
     "asOf": "2026-12-10",
     "source": "TWSE BFI82U",
     "foreign": -8297817641.0,
-    "trust": 1264049788.0,
+    "trust": 1842592108.0,
     "dealer_self": -879400001.0,
     "dealer_hedge": 420879056.0,
     "dealer_total": -458520945.0
@@ -399,7 +413,7 @@
     }
   ],
   "v22": {
-    "enrichedAt": "2026-12-10T18:59:54+08:00",
+    "enrichedAt": "2026-12-10T22:46:43+08:00",
     "version": "2.2.1"
   }
 }

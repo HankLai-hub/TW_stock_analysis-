@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:54:02+08:00",
+  "generatedAt": "2026-12-10T22:40:53+08:00",
   "macro": {
     "us2y": {
       "value": 4.78,
@@ -51,18 +51,18 @@
       "state": "official_weekly"
     },
     "cpi": {
-      "value": null,
-      "display": "N/A",
-      "change": "+0.4% MoM",
-      "asOf": "2026-10",
+      "value": 3.6770105083888227,
+      "display": "3.7% YoY",
+      "change": "-0.1% MoM",
+      "asOf": "2026-11",
       "source": "U.S. BLS",
       "state": "official_monthly"
     },
     "coreCpi": {
-      "value": null,
-      "display": "N/A",
-      "change": "+0.3% MoM",
-      "asOf": "2026-10",
+      "value": 2.888098660815608,
+      "display": "2.9% YoY",
+      "change": "+0.2% MoM",
+      "asOf": "2026-11",
       "source": "U.S. BLS",
       "state": "official_monthly"
     },
@@ -107,10 +107,10 @@
       "state": "authorization_required"
     },
     "sox": {
-      "value": 9228.14,
-      "display": "9,228.14",
-      "change": "+0.00%",
-      "asOf": "2026-12-09",
+      "value": 9295.29,
+      "display": "9,295.29",
+      "change": "+0.73%",
+      "asOf": "2026-12-10",
       "source": "Nasdaq Global Indexes (SOX)",
       "state": "official"
     },
@@ -212,9 +212,9 @@
     ]
   },
   "risk": {
-    "score": 28,
+    "score": 18,
     "label": "Risk-Off",
-    "confidence": 50,
+    "confidence": 75,
     "drivers": [
       {
         "name": "美債10Y",
@@ -225,6 +225,11 @@
         "name": "10Y實質利率",
         "direction": "negative",
         "reason": "2.81%：長久期資產壓力"
+      },
+      {
+        "name": "美國CPI",
+        "direction": "negative",
+        "reason": "3.7% YoY：通膨偏高"
       }
     ],
     "note": "全球宏觀分數只使用美債、實質利率、能源與通膨；未將未授權的股價指數硬塞入模型。"
@@ -253,12 +258,12 @@
     {
       "name": "Federal Reserve monetary-policy RSS",
       "status": "ok",
-      "asOf": "2026-12-10T18:54:03+08:00"
+      "asOf": "2026-12-10T22:40:55+08:00"
     },
     {
       "name": "Federal Reserve FOMC calendar",
       "status": "ok",
-      "asOf": "2026-12-10T18:54:04+08:00"
+      "asOf": "2026-12-10T22:40:55+08:00"
     },
     {
       "name": "Federal Reserve FOMC calendar V2.2.1",
@@ -306,7 +311,7 @@
     "note": "V2.2.1 single-series recent-window fallback. Set FRED_EQUITY_FALLBACK=NO to keep S&P/Nasdaq as N/A."
   },
   "v221": {
-    "repairedAt": "2026-12-10T18:59:49+08:00",
+    "repairedAt": "2026-12-10T22:46:41+08:00",
     "version": "2.2.1"
   }
 }
