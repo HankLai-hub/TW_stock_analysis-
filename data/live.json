@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T06:17:48+08:00",
+  "generatedAt": "2026-12-12T08:31:49+08:00",
   "runKind": "afterhours",
   "marketPhase": "週末／休市",
-  "nextExpected": "下一個排程約 2 小時 50 分鐘後",
+  "nextExpected": "下一個排程約 36 分鐘後",
   "intradayFeed": {
     "state": "not_configured",
     "label": "盤中授權資料源尚未設定",
@@ -46,9 +46,9 @@
       "source": "CBC"
     },
     "tx": {
-      "value": "38,930",
-      "change": "+0.79%",
-      "asOf": "2026-12-10",
+      "value": "36,554",
+      "change": "-6.19%",
+      "asOf": "2026-12-11",
       "state": "official_close",
       "source": "TAIFEX"
     },
@@ -61,21 +61,21 @@
       "rawValueYi": -501.8792
     },
     "foreignTx": {
-      "value": "-100,001 口",
-      "change": "多 9,739 / 空 109,740",
-      "asOf": "2026-12-10",
+      "value": "-96,653 口",
+      "change": "多 11,818 / 空 108,471",
+      "asOf": "2026-12-11",
       "state": "official_afterhours",
       "source": "TAIFEX"
     },
     "putCall": {
-      "value": "成交 87.72%",
-      "change": "OI 54.83%",
-      "asOf": "2026-12-10",
+      "value": "成交 83.91%",
+      "change": "OI 55.75%",
+      "asOf": "2026-12-11",
       "state": "official_afterhours",
       "source": "TAIFEX"
     },
     "margin": {
-      "value": "上市 4,238.24 億",
+      "value": "上市 N/A",
       "change": "上櫃 1,894,680 張",
       "asOf": "2026-12-11",
       "state": "official_afterhours",
@@ -134,23 +134,14 @@
       "asOf": "2026-12-11",
       "state": "official_afterhours",
       "source": "TWSE BFI82U"
-    },
-    "shortBalance": {
-      "value": "203,135 張",
-      "change": "較前日 +4,597 張",
-      "asOf": "2026-12-11",
-      "state": "official_afterhours",
-      "source": "TWSE MI_MARGN"
-    },
-    "borrowShortBalance": {
-      "value": "126.90 億股",
-      "change": "1071 檔加總；單位為股",
-      "asOf": "2026-12-11",
-      "state": "official_afterhours",
-      "source": "TWSE TWT93U"
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "TWSE margin market total",
+      "message": "fetch failed: https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=csv&selectType=MS: HTTP Error 404: "
+    }
+  ],
   "sourceStatus": [
     {
       "name": "TWSE MI_INDEX",
@@ -191,19 +182,19 @@
     {
       "name": "TAIFEX institutional TX",
       "state": "ok",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "detail": "OpenAPI"
     },
     {
       "name": "TAIFEX Put/Call",
       "state": "ok",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "detail": ""
     },
     {
       "name": "TAIFEX TX daily",
       "state": "ok",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "detail": ""
     },
     {
@@ -214,9 +205,9 @@
     },
     {
       "name": "TWSE margin market total",
-      "state": "ok",
-      "asOf": "2026-12-11",
-      "detail": "融資金額(仟元)→億元"
+      "state": "error",
+      "asOf": "",
+      "detail": "fetch failed: https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=csv&selectType=MS: HTTP Error 404: "
     },
     {
       "name": "TPEx margin",
@@ -232,15 +223,15 @@
     },
     {
       "name": "TWSE V2.2.1 short balance",
-      "state": "ok",
+      "state": "error",
       "asOf": "2026-12-11",
-      "detail": "MI_MARGN market total"
+      "detail": "HTTP Error 404: "
     },
     {
       "name": "TWSE V2.2.1 securities-lending short balance",
-      "state": "ok",
+      "state": "error",
       "asOf": "2026-12-11",
-      "detail": "TWT93U per-security balances summed in shares"
+      "detail": "HTTP Error 404: "
     },
     {
       "name": "TWSE V2.2.1 sector strength",
@@ -250,9 +241,9 @@
     }
   ],
   "risk": {
-    "score": 9.7,
+    "score": 9.1,
     "label": "Risk-Off",
-    "confidence": 72,
+    "confidence": 100,
     "components": [
       {
         "name": "TAIEX",
@@ -267,6 +258,12 @@
         "reason": "收盤 -6.31%"
       },
       {
+        "name": "臺指期",
+        "score": 0.0,
+        "weight": 10,
+        "reason": "TX -6.19%"
+      },
+      {
         "name": "市場廣度",
         "score": 7.7,
         "weight": 20,
@@ -277,6 +274,12 @@
         "score": 24.9,
         "weight": 22,
         "reason": "-502 億"
+      },
+      {
+        "name": "外資TX",
+        "score": 11.3,
+        "weight": 18,
+        "reason": "-96,653 口"
       }
     ],
     "drivers": [
@@ -293,16 +296,16 @@
         "score": 7.7
       },
       {
+        "name": "外資TX",
+        "direction": "negative",
+        "reason": "-96,653 口",
+        "score": 11.3
+      },
+      {
         "name": "櫃買",
         "direction": "negative",
         "reason": "收盤 -6.31%",
         "score": 0.0
-      },
-      {
-        "name": "外資現貨",
-        "direction": "negative",
-        "reason": "-502 億",
-        "score": 24.9
       }
     ],
     "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
@@ -383,7 +386,7 @@
     }
   ],
   "v22": {
-    "enrichedAt": "2026-12-12T06:18:28+08:00",
+    "enrichedAt": "2026-12-12T08:32:24+08:00",
     "version": "2.2.1"
   }
 }
