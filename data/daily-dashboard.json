@@ -1,24 +1,24 @@
 {
   "schemaVersion": "2.2.1",
-  "generatedAt": "2026-12-16T19:50:12+08:00",
+  "generatedAt": "2026-12-16T20:11:02+08:00",
   "meta": {
     "reportType": "每日盤前分析",
     "title": "2026/12/16 台股盤前作戰儀表板 V2.2.1",
-    "updatedAt": "2026/12/16 19:51",
+    "updatedAt": "2026/12/16 20:12",
     "timezone": "Asia/Taipei",
-    "twDate": "2026-12-16",
+    "twDate": "2026-12-15",
     "usDate": "2026-12-15",
-    "dataStatus": "自動日報｜Single Source of Truth｜3 stale / 2 N/A"
+    "dataStatus": "自動日報｜Single Source of Truth"
   },
-  "score": 68.2,
-  "scoreLabel": "偏多",
-  "confidence": "72%",
+  "score": 17.9,
+  "scoreLabel": "Risk-Off",
+  "confidence": "66%",
   "regime": "Risk-Off",
-  "headline": "市場風險偏好改善，但仍需確認外資與中小型股是否同步跟上。",
+  "headline": "資金、期貨曝險與市場廣度形成偏空共振，短線先以風險控制為優先。",
   "quickTake": [
-    "價格面：TAIEX +2.12%、櫃買 +3.62%。",
-    "法人曝險：外資現貨 +1 億；外資 TX -93,429 口（資料至 2026-12-15，不納入今日方向）。",
-    "市場廣度：上漲家數占漲跌家數約 71.1%，廣度偏強。",
+    "價格面：TAIEX -2.50%、櫃買 +3.62%。",
+    "法人曝險：外資現貨 -90 億；外資 TX -93,429 口。",
+    "市場廣度：上漲家數占漲跌家數約 20.0%，內部結構偏弱。",
     "全球宏觀：美10Y 4.84%、Brent $101.36、CPI 3.7% YoY；全球宏觀 Risk-Off 18分。"
   ],
   "kpis": [
@@ -30,15 +30,15 @@
     },
     {
       "label": "台股風險分數",
-      "value": "68.2",
-      "tone": "good",
-      "note": "偏多"
+      "value": "17.9",
+      "tone": "bad",
+      "note": "Risk-Off"
     },
     {
       "label": "外資現貨",
-      "value": "+0.56 億",
+      "value": "-89.77 億",
       "tone": "neutral",
-      "note": "2026-12-16"
+      "note": "2026-12-15"
     },
     {
       "label": "外資 TX",
@@ -48,15 +48,15 @@
     },
     {
       "label": "市場廣度",
-      "value": "1283↑ / 522↓",
+      "value": "199↑ / 797↓",
       "tone": "neutral",
-      "note": "2026-12-16"
+      "note": "2026-12-15"
     },
     {
       "label": "資料稽核",
-      "value": "STALE",
-      "tone": "bad",
-      "note": "N/A 2 項"
+      "value": "OK",
+      "tone": "good",
+      "note": "N/A 0 項"
     }
   ],
   "marketThemes": [
@@ -76,7 +76,7 @@
     },
     {
       "rank": 2,
-      "tone": "good",
+      "tone": "warn",
       "weight": "高權重",
       "title": "外資現貨 × 期貨曝險",
       "chain": [
@@ -85,7 +85,7 @@
         "USD/TWD",
         "市場廣度"
       ],
-      "thesis": "外資現貨 +0.56 億；外資 TX -93,429 口。",
+      "thesis": "外資現貨 -89.77 億；外資 TX -93,429 口。",
       "watch": "需觀察現貨與期貨是否連續同向，而不是只看單日。"
     },
     {
@@ -175,10 +175,10 @@
     {
       "rank": 4,
       "name": "外資現貨",
-      "value": "+0.56 億",
+      "value": "-89.77 億",
       "tone": "neutral",
       "why": "現貨方向可確認外資是否真正增加台股曝險。",
-      "trigger": "連續 3 日同方向且規模擴大。｜資料日 2026-12-16"
+      "trigger": "連續 3 日同方向且規模擴大。｜資料日 2026-12-15"
     },
     {
       "rank": 5,
@@ -256,19 +256,6 @@
       "verification": "背景資訊／需查核原始來源"
     },
     {
-      "category": "能源",
-      "time": "2026-12-16 15:55",
-      "impact": 5,
-      "title": "Oil prices rise on US crude stock draw, Middle East supply risks - Anadolu Ajansı",
-      "fact": "Oil prices rise on US crude stock draw, Middle East supply risks - Anadolu Ajansı",
-      "reaction": "同期市場觀察：S&P 500 -1.30%、Nasdaq -0.87%、SOX +0.00%、美10Y -2 bp、Brent +6.48%、USD/TWD 33.098。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 能源航運",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdlhNZDJoOFZyRXVZdVpLVmJzU0x4aUpwZnc3NzQ0Nk8yNDhwMDJBTnZCc2xpdFZVd2VpU3pyVXJjb2tOWVZMdXFUTVZWZVVXVU1BZ3ktWFFQamN3bGlob1M3cUxmZ3RmYUdkeWhLejZtNDJScV9rbC1qNDNydW1FU2ZQQTdPcHF2Wnd2Zno4RE5fSExvc05hRzBUS1ZEVTF1RC1LcnQzRGvSAbABQVVfeXFMTkUwU1dwYlppVG0yemlpZjdTYl9GMzBUUTlwNFRnRmJzX05qNUdidTBBd0lSbXFGMzh0cWgybk03bTREc2NMVkdNdjRHdnRXNHV2OE96STJRNXcwcGs5SDFNYm1uOVpuOEhfMHRLOGtDNGZnX0FNQjdlQ2JwczhQOVBUa1F0cDE2NFM5WFM5M0h0YTVVOFYyR0Nad0M0NFA3NDZTMG1TSFNMYlZNX2NiU1k?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
       "category": "地緣政治",
       "time": "2026-12-16 14:41",
       "impact": 5,
@@ -309,6 +296,19 @@
     },
     {
       "category": "能源",
+      "time": "2026-12-16 07:55",
+      "impact": 3,
+      "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
+      "fact": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
+      "reaction": "同期市場觀察：S&P 500 -1.30%、Nasdaq -0.87%、SOX +0.00%、美10Y -2 bp、Brent +6.48%、USD/TWD 33.098。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 總體市場",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "能源",
       "time": "2026-12-16 07:46",
       "impact": 3,
       "title": "Saudi Aramco Seeks to Reroute Crude Away From Strait of Hormuz, Sources Say - EnergyNow.com",
@@ -331,6 +331,19 @@
       "sourceKeys": [],
       "source": "Google News discovery · 歐洲安全",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0pYc3JNQXhiV2l4bnduYW91dS04d2xtVTRqbnFUcFV4Q2M1RW9sZ0hKOTF3Q1JqWWJTak80cFNUZzBkVmJfZXJ4ZU0ybzE4eXlsd3JLWjNtTnB4bnc5VlFSMERnaF9abzFLODNmZGpTVEVrWHpCdUtZYVBpN1ZmenEtbTl5RmRVOVE?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "能源",
+      "time": "2026-12-16 04:57",
+      "impact": 5,
+      "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ",
+      "fact": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks - WSJ",
+      "reaction": "同期市場觀察：S&P 500 -1.30%、Nasdaq -0.87%、SOX +0.00%、美10Y -2 bp、Brent +6.48%、USD/TWD 33.098。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 能源航運",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm?oc=5",
       "verification": "背景資訊／需查核原始來源"
     },
     {
@@ -477,29 +490,16 @@
       "verification": "背景資訊／需查核原始來源"
     },
     {
-      "category": "能源",
-      "time": "2026-12-15 10:00",
-      "impact": 3,
-      "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-      "fact": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-      "reaction": "同期市場觀察：S&P 500 -1.30%、Nasdaq -0.87%、SOX +0.00%、美10Y -2 bp、Brent +6.48%、USD/TWD 33.098。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 總體市場",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
       "category": "總體市場",
-      "time": "2026-12-15 09:37",
+      "time": "2026-12-15 08:05",
       "impact": 3,
-      "title": "Major Wall Street banks are collectively betting on a flattening yield curve: weakening U.S. stocks, cooling inflation expectations, and a回流 of safe-haven funds into U.S. Treasuries. - Moomoo",
-      "fact": "Major Wall Street banks are collectively betting on a flattening yield curve: weakening U.S. stocks, cooling inflation expectations, and a回流 of safe-haven funds into U.S. Treasuries. - Moomoo",
+      "title": "Thornburg Strategic Income Fund Q3 2026 Commentary (TSIIX) - Seeking Alpha",
+      "fact": "Thornburg Strategic Income Fund Q3 2026 Commentary (TSIIX) - Seeking Alpha",
       "reaction": "同期市場觀察：S&P 500 -1.30%、Nasdaq -0.87%、SOX +0.00%、美10Y -2 bp、Brent +6.48%、USD/TWD 33.098。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "Google News discovery · 總體市場",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUNSV3NDeUtrWW1aaWY4S2FBUHFMSmdfNGFmTlRQQkNsWEIwWFpENnJYc2o0dm44X1dnRnZmS0ZYSVBtYnhUNnVhS0xsU0tyaUF1T0NGS3BJR09zZ1BkSHpFQUJsUmxPREZZWmVRMVh3REhVZGJJVWNDdEFGV200QmRvckpoUFJ4enRjZTdVMUk1eS1xeUFkR2dyblZXNnozME9udzlIaHgwbTVy?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUh1T0RlQ01ZNURYdHRSenNVSXB4cHFPRzRKRDhiTmZaN0xaZ3h1ZGtCRkpXcWo4Ry0wNGFfRVRGWVAxb2sxVU5JemQ1SktXU3NzcUl1bzNKb2tSXzZyYUVOdVZPQ1N1WDBicDBJWnBSR0FrSXlqekFfeW54MEdCaE1kbFRYTE1GM05fNGJRMVRMLW1VR1NrVTFhbVllbE1NXzRHTGF0ckRpc3FZY1ow?oc=5",
       "verification": "背景資訊／需查核原始來源"
     },
     {
@@ -591,21 +591,21 @@
     "rows": [
       [
         "外資",
-        "+0.56 億",
-        "2026-12-16",
+        "-89.77 億",
+        "2026-12-15",
         "TWSE BFI82U"
       ],
       [
         "投信",
-        "+9.25 億",
-        "2026-12-16",
+        "-198.70 億",
+        "2026-12-15",
         "TWSE BFI82U"
       ],
       [
         "自營商",
-        "+33.75 億",
-        "2026-12-16",
-        "TWSE BFI82U｜自行 -7.12 億 / 避險 +40.86 億"
+        "+5.33 億",
+        "2026-12-15",
+        "TWSE BFI82U｜自行 +7.19 億 / 避險 -1.86 億"
       ]
     ]
   },
@@ -624,7 +624,7 @@
     },
     {
       "label": "期現貨基差",
-      "value": "N/A",
+      "value": "-135.06 點",
       "note": "僅在 TX 與現貨資料日相同時自動計算。",
       "tone": "neutral"
     },
@@ -645,45 +645,28 @@
     {
       "label": "融資",
       "value": "上市 4,180.46 億",
-      "note": "上櫃 1,887,852 張 · 2026-12-15",
+      "note": "上櫃 1,887,852 張 · 本次抓取未更新 · 2026-12-15",
       "tone": "neutral"
     },
     {
       "label": "融券 / 借券賣出",
-      "value": "融券 N/A",
-      "note": "借券賣出 N/A · N/A；兩者單位與機制不同，不相加。",
+      "value": "融券 203,620 張",
+      "note": "借券賣出 127.11 億股 · 2026-12-15；兩者單位與機制不同，不相加。",
       "tone": "neutral"
     }
   ],
   "breadth": {
-    "advancers": 1283,
-    "decliners": 522,
-    "taiexChange": "+2.12%",
-    "otcChange": "+3.62%",
-    "note": "最新官方完整交易日 2026-12-16；若家數缺漏則顯示 N/A，不以 0 代替。"
+    "advancers": 199,
+    "decliners": 797,
+    "taiexChange": "-2.50%",
+    "otcChange": "+3.62% · 本次抓取未更新",
+    "note": "最新官方完整交易日 2026-12-15；若家數缺漏則顯示 N/A，不以 0 代替。"
   },
   "levels": {
-    "current": 36866.52,
+    "current": 36102.06,
     "resistance": [
       {
         "label": "近20日收盤壓力",
-        "price": "37,028.17",
-        "strength": "資料型"
-      },
-      {
-        "label": "整數技術關卡",
-        "price": "37,000",
-        "strength": "技術參考"
-      }
-    ],
-    "support": [
-      {
-        "label": "近20日收盤支撐",
-        "price": "36,814.39",
-        "strength": "資料型"
-      },
-      {
-        "label": "次支撐",
         "price": "36,811.89",
         "strength": "資料型"
       },
@@ -692,84 +675,86 @@
         "price": "36,500",
         "strength": "技術參考"
       }
+    ],
+    "support": [
+      {
+        "label": "近20日收盤支撐",
+        "price": "36,033.29",
+        "strength": "資料型"
+      },
+      {
+        "label": "整數技術關卡",
+        "price": "36,000",
+        "strength": "技術參考"
+      }
     ]
   },
   "sectors": [
     {
       "name": "半導體",
-      "direction": "落後大盤",
-      "change": "+1.93%",
-      "relative": "相對 TAIEX -0.19 個百分點",
-      "tone": "bad",
-      "asOf": "2026-12-16",
+      "direction": "約同步",
+      "change": "-2.55%",
+      "relative": "相對 TAIEX -0.05 個百分點",
+      "tone": "warn",
+      "asOf": "2026-12-15",
       "source": "TWSE MI_INDEX (type=IND)",
-      "desc": "相對 TAIEX -0.19 個百分點；為產業指數價格強弱，不代表資金淨流入"
+      "desc": "相對 TAIEX -0.05 個百分點；為產業指數價格強弱，不代表資金淨流入"
     },
     {
       "name": "電子零組件",
-      "direction": "領先大盤",
-      "change": "+4.79%",
-      "relative": "相對 TAIEX +2.67 個百分點",
-      "tone": "good",
-      "asOf": "2026-12-16",
+      "direction": "落後大盤",
+      "change": "-3.12%",
+      "relative": "相對 TAIEX -0.62 個百分點",
+      "tone": "bad",
+      "asOf": "2026-12-15",
       "source": "TWSE MI_INDEX (type=IND)",
-      "desc": "相對 TAIEX +2.67 個百分點；為產業指數價格強弱，不代表資金淨流入"
+      "desc": "相對 TAIEX -0.62 個百分點；為產業指數價格強弱，不代表資金淨流入"
     },
     {
       "name": "金融",
       "direction": "落後大盤",
-      "change": "+0.30%",
-      "relative": "相對 TAIEX -1.82 個百分點",
+      "change": "-2.80%",
+      "relative": "相對 TAIEX -0.30 個百分點",
       "tone": "bad",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-15",
       "source": "TWSE MI_INDEX (type=IND)",
-      "desc": "相對 TAIEX -1.82 個百分點；為產業指數價格強弱，不代表資金淨流入"
+      "desc": "相對 TAIEX -0.30 個百分點；為產業指數價格強弱，不代表資金淨流入"
     },
     {
       "name": "航運",
-      "direction": "落後大盤",
-      "change": "-1.00%",
-      "relative": "相對 TAIEX -3.12 個百分點",
-      "tone": "bad",
-      "asOf": "2026-12-16",
+      "direction": "領先大盤",
+      "change": "-1.81%",
+      "relative": "相對 TAIEX +0.69 個百分點",
+      "tone": "good",
+      "asOf": "2026-12-15",
       "source": "TWSE MI_INDEX (type=IND)",
-      "desc": "相對 TAIEX -3.12 個百分點；為產業指數價格強弱，不代表資金淨流入"
+      "desc": "相對 TAIEX +0.69 個百分點；為產業指數價格強弱，不代表資金淨流入"
     },
     {
       "name": "資訊服務",
-      "direction": "落後大盤",
-      "change": "-0.13%",
-      "relative": "相對 TAIEX -2.25 個百分點",
-      "tone": "bad",
-      "asOf": "2026-12-16",
+      "direction": "領先大盤",
+      "change": "-1.11%",
+      "relative": "相對 TAIEX +1.39 個百分點",
+      "tone": "good",
+      "asOf": "2026-12-15",
       "source": "TWSE MI_INDEX (type=IND)",
-      "desc": "相對 TAIEX -2.25 個百分點；為產業指數價格強弱，不代表資金淨流入"
+      "desc": "相對 TAIEX +1.39 個百分點；為產業指數價格強弱，不代表資金淨流入"
     },
     {
       "name": "電子工業",
-      "direction": "領先大盤",
-      "change": "+2.49%",
-      "relative": "相對 TAIEX +0.37 個百分點",
-      "tone": "good",
-      "asOf": "2026-12-16",
+      "direction": "約同步",
+      "change": "-2.50%",
+      "relative": "相對 TAIEX +0.00 個百分點",
+      "tone": "warn",
+      "asOf": "2026-12-15",
       "source": "TWSE MI_INDEX (type=IND)",
-      "desc": "相對 TAIEX +0.37 個百分點；為產業指數價格強弱，不代表資金淨流入"
-    },
-    {
-      "name": "櫃買（中小型代理）",
-      "direction": "領先大盤",
-      "change": "+3.62%",
-      "relative": "相對 TAIEX +1.50 個百分點",
-      "tone": "good",
-      "asOf": "2026-12-16",
-      "source": "TPEx",
-      "desc": "相對 TAIEX +1.50 個百分點；此卡為市場代理，不代表產業淨資金流"
+      "desc": "相對 TAIEX +0.00 個百分點；為產業指數價格強弱，不代表資金淨流入"
     }
   ],
   "scenarios": [
     {
       "type": "BULL",
-      "weight": 37,
+      "weight": 10,
       "title": "風險條件改善",
       "tone": "good",
       "conditions": [
@@ -781,7 +766,7 @@
     },
     {
       "type": "BASE",
-      "weight": 53,
+      "weight": 38,
       "title": "高檔震盪／訊號分歧",
       "tone": "warn",
       "conditions": [
@@ -793,7 +778,7 @@
     },
     {
       "type": "BEAR",
-      "weight": 10,
+      "weight": 52,
       "title": "風險條件惡化",
       "tone": "bad",
       "conditions": [
@@ -805,9 +790,9 @@
     }
   ],
   "invalidation": [
-    "Risk Score 跌破 45 並連續維持兩次更新。",
-    "市場廣度跌破 40%，中小型股明顯轉弱。",
-    "外資現貨轉賣，且外資 TX 更新至最新交易日後仍偏空。"
+    "Risk Score 回升至 45 以上並連續維持兩次更新。",
+    "市場廣度回到 50% 以上，且櫃買相對強度同步改善。",
+    "外資現貨轉為淨買超，外資 TX 淨空顯著收斂。"
   ],
   "events": [
     {
@@ -877,7 +862,7 @@
   "freshness": [
     {
       "name": "TAIEX",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "state": "latest",
       "source": "TWSE"
     },
@@ -889,32 +874,32 @@
     },
     {
       "name": "外資現貨",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "state": "latest",
       "source": "TWSE BFI82U"
     },
     {
       "name": "投信",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "state": "latest",
       "source": "TWSE BFI82U"
     },
     {
       "name": "自營商",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "state": "latest",
       "source": "TWSE BFI82U"
     },
     {
       "name": "外資 TX",
       "date": "2026-12-15",
-      "state": "stale",
+      "state": "latest",
       "source": "TAIFEX"
     },
     {
       "name": "Put/Call",
       "date": "2026-12-15",
-      "state": "stale",
+      "state": "latest",
       "source": "TAIFEX"
     },
     {
@@ -926,26 +911,26 @@
     {
       "name": "融資",
       "date": "2026-12-15",
-      "state": "stale",
+      "state": "latest",
       "source": "TWSE / TPEx（不同單位）"
     },
     {
       "name": "融券",
-      "date": "N/A",
-      "state": "missing",
-      "source": "N/A"
+      "date": "2026-12-15",
+      "state": "latest",
+      "source": "TWSE MI_MARGN"
     },
     {
       "name": "借券賣出",
-      "date": "N/A",
-      "state": "missing",
-      "source": "N/A"
+      "date": "2026-12-15",
+      "state": "latest",
+      "source": "TWSE TWT93U"
     },
     {
       "name": "市場廣度",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "state": "latest",
-      "source": "TWSE/TPEx 股票"
+      "source": "TWSE 股票"
     },
     {
       "name": "US 10Y",
@@ -986,9 +971,9 @@
   ],
   "whyVolume": {
     "status": "normal",
-    "date": "2026-12-16",
-    "turnover": "8,955 億",
-    "ratioTo20dMedian": 1.1,
+    "date": "2026-12-15",
+    "turnover": "6,280 億",
+    "ratioTo20dMedian": 0.73,
     "label": "成交量未達 20 日中位數 1.3 倍異常門檻",
     "confidence": "資料型",
     "candidates": [
@@ -1005,8 +990,8 @@
     "note": "僅在成交值異常且存在可驗證市場結構事件時提供原因候選；無證據時維持 N/A，不把相關性當因果。"
   },
   "diagnostics": {
-    "stale": 3,
-    "missing": 2,
+    "stale": 0,
+    "missing": 0,
     "globalErrors": [
       {
         "source": "Federal Reserve FOMC calendar repair",
