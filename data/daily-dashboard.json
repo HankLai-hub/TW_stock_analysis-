@@ -1,20 +1,20 @@
 {
   "schemaVersion": "2.2.1",
-  "generatedAt": "2026-12-18T13:41:24+08:00",
+  "generatedAt": "2026-12-18T14:23:03+08:00",
   "meta": {
     "reportType": "每日盤前分析",
     "title": "2026/12/18 台股盤前作戰儀表板 V2.2.1",
-    "updatedAt": "2026/12/18 13:42",
+    "updatedAt": "2026/12/18 14:23",
     "timezone": "Asia/Taipei",
     "twDate": "2026-12-17",
     "usDate": "2026-12-17",
     "dataStatus": "自動日報｜Single Source of Truth"
   },
-  "score": 66.1,
-  "scoreLabel": "偏多",
-  "confidence": "100%",
+  "score": 72.0,
+  "scoreLabel": "Risk-On",
+  "confidence": "78%",
   "regime": "Risk-Off",
-  "headline": "市場風險偏好改善，但仍需確認外資與中小型股是否同步跟上。",
+  "headline": "價格、資金與市場廣度形成 Risk-On 共振，但仍需防範槓桿快速升溫。",
   "quickTake": [
     "價格面：TAIEX +3.80%、櫃買 +4.37%。",
     "法人曝險：外資現貨 -96 億；外資 TX -101,935 口。",
@@ -30,9 +30,9 @@
     },
     {
       "label": "台股風險分數",
-      "value": "66.1",
+      "value": "72.0",
       "tone": "good",
-      "note": "偏多"
+      "note": "Risk-On"
     },
     {
       "label": "外資現貨",
@@ -334,6 +334,19 @@
       "verification": "背景資訊／需查核原始來源"
     },
     {
+      "category": "地緣政治",
+      "time": "2026-12-18 00:57",
+      "impact": 5,
+      "title": "Putin Orders Military Infrastructure Expansion Near NATO Borders - The Moscow Times",
+      "fact": "Putin Orders Military Infrastructure Expansion Near NATO Borders - The Moscow Times",
+      "reaction": "同期市場觀察：S&P 500 +1.17%、Nasdaq +4.14%、SOX +0.00%、美10Y +9 bp、Brent -1.13%、USD/TWD 33.120。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 歐洲安全",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5BaEV3WDFuLXQ1ZGxaZENCS3Z0ZlRSanFBMWhfelRyaGhQR2llOHNLdm1EUmgwb1hiYTlpM2xmdGV4VTdIZ2ZPbWplNXZwN3Q0VVNsR0JaSmRMbWdqaWpGWWppX2pTSjlwd0Ixb3ZzQ1duTzQwcXpkRG5GN3NNeWdkYmxabUlzQjJ3VUJrUEF3M3VUZlVlWHg5VjlZY3kwXy1XLTY5c1RJWGNlUno0QVFXc3o?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
       "category": "總體市場",
       "time": "2026-12-17 23:55",
       "impact": 3,
@@ -566,19 +579,6 @@
       "source": "TWSE",
       "link": "/rwd/zh/news/newsDetail/8a8216d6a2736a5201a27e25adaf003b",
       "verification": "官方來源"
-    },
-    {
-      "category": "總體市場",
-      "time": "2026-12-17 06:53",
-      "impact": 3,
-      "title": "US stocks jump with tech; US yields, dollar also rise - Reuters",
-      "fact": "US stocks jump with tech; US yields, dollar also rise - Reuters",
-      "reaction": "同期市場觀察：S&P 500 +1.17%、Nasdaq +4.14%、SOX +0.00%、美10Y +9 bp、Brent -1.13%、USD/TWD 33.120。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 總體市場",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-      "verification": "背景資訊／需查核原始來源"
     }
   ],
   "flow": {
@@ -645,7 +645,7 @@
     {
       "label": "融資",
       "value": "上市 4,245.27 億",
-      "note": "上櫃 1,889,090 張 · 2026-12-17",
+      "note": "上櫃 1,889,090 張 · 本次抓取未更新 · 2026-12-17",
       "tone": "neutral"
     },
     {
@@ -769,7 +769,7 @@
   "scenarios": [
     {
       "type": "BULL",
-      "weight": 34,
+      "weight": 41,
       "title": "風險條件改善",
       "tone": "good",
       "conditions": [
@@ -781,7 +781,7 @@
     },
     {
       "type": "BASE",
-      "weight": 56,
+      "weight": 49,
       "title": "高檔震盪／訊號分歧",
       "tone": "warn",
       "conditions": [
