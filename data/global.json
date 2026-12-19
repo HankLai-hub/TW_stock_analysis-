@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T04:33:08+08:00",
+  "generatedAt": "2026-12-19T09:20:53+08:00",
   "macro": {
     "us2y": {
       "value": 4.81,
       "display": "4.81%",
-      "change": "+10 bp",
-      "asOf": "2026-12-17",
+      "change": "+0 bp",
+      "asOf": "2026-12-18",
       "source": "U.S. Treasury",
       "state": "official_daily"
     },
     "us10y": {
-      "value": 4.99,
-      "display": "4.99%",
-      "change": "+9 bp",
-      "asOf": "2026-12-17",
+      "value": 4.98,
+      "display": "4.98%",
+      "change": "-1 bp",
+      "asOf": "2026-12-18",
       "source": "U.S. Treasury",
       "state": "official_daily"
     },
     "us30y": {
-      "value": 5.38,
-      "display": "5.38%",
-      "change": "+8 bp",
-      "asOf": "2026-12-17",
+      "value": 5.37,
+      "display": "5.37%",
+      "change": "-1 bp",
+      "asOf": "2026-12-18",
       "source": "U.S. Treasury",
       "state": "official_daily"
     },
     "spread2s10s": {
-      "value": 18.00000000000006,
-      "display": "+18 bp",
+      "value": 17.00000000000008,
+      "display": "+17 bp",
       "change": "10Y - 2Y",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "U.S. Treasury",
       "state": "official_daily"
     },
     "real10y": {
-      "value": 2.86,
-      "display": "2.86%",
+      "value": 2.84,
+      "display": "2.84%",
       "change": "10Y real yield",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "U.S. Treasury",
       "state": "official_daily"
     },
@@ -117,17 +117,16 @@
       "state": "official_secondary"
     },
     "nasdaq": {
-      "value": 24420.18,
-      "display": "24,420.18",
-      "change": "+4.14%",
-      "asOf": "2026-12-17",
-      "source": "FRED NASDAQCOM",
-      "state": "official_secondary"
+      "display": "N/A",
+      "change": "",
+      "asOf": "N/A",
+      "source": "Nasdaq Composite",
+      "state": "authorization_required"
     },
     "sox": {
-      "value": 10163.11,
-      "display": "10,163.11",
-      "change": "-0.17%",
+      "value": 10194.41,
+      "display": "10,194.41",
+      "change": "+0.00%",
       "asOf": "2026-12-18",
       "source": "Nasdaq Global Indexes (SOX)",
       "state": "official"
@@ -235,7 +234,7 @@
     "tone": "neutral",
     "note": "官方跨資產資料尚未形成單一方向，應搭配授權股票指數與台股資金面。",
     "bullets": [
-      "美10Y單日上升 9bp。",
+      "美10Y單日下降 1bp。",
       "Fed Broad Dollar最新週資料走弱 0.03%。"
     ]
   },
@@ -247,12 +246,12 @@
       {
         "name": "美債10Y",
         "direction": "negative",
-        "reason": "4.99%：偏不利科技估值"
+        "reason": "4.98%：偏不利科技估值"
       },
       {
         "name": "10Y實質利率",
         "direction": "negative",
-        "reason": "2.86%：長久期資產壓力"
+        "reason": "2.84%：長久期資產壓力"
       },
       {
         "name": "美國CPI",
@@ -266,12 +265,12 @@
     {
       "name": "U.S. Treasury yield curve",
       "status": "ok",
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "name": "U.S. Treasury real yields",
       "status": "ok",
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "name": "Federal Reserve H.10 broad dollar",
@@ -286,22 +285,22 @@
     {
       "name": "Federal Reserve monetary-policy RSS",
       "status": "ok",
-      "asOf": "2026-12-19T04:33:09+08:00"
+      "asOf": "2026-12-19T09:20:54+08:00"
     },
     {
       "name": "U.S. BLS RSS",
       "status": "ok",
-      "asOf": "2026-12-19T04:33:09+08:00"
+      "asOf": "2026-12-19T09:20:54+08:00"
     },
     {
       "name": "U.S. BLS official release calendar",
       "status": "ok",
-      "asOf": "2026-12-19T04:33:10+08:00"
+      "asOf": "2026-12-19T09:20:55+08:00"
     },
     {
       "name": "Federal Reserve FOMC calendar",
       "status": "ok",
-      "asOf": "2026-12-19T04:33:10+08:00"
+      "asOf": "2026-12-19T09:20:55+08:00"
     },
     {
       "name": "FRED EIA crude-oil fallback V2.2.1",
@@ -318,6 +317,10 @@
   ],
   "errors": [
     {
+      "source": "FRED nasdaq fallback",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "Federal Reserve FOMC calendar repair",
       "message": "no validated current-year FOMC section (expected 6-10 meetings)"
     }
@@ -327,7 +330,7 @@
     "note": "V2.2.1 single-series recent-window fallback. Set FRED_EQUITY_FALLBACK=NO to keep S&P/Nasdaq as N/A."
   },
   "v221": {
-    "repairedAt": "2026-12-19T04:33:12+08:00",
+    "repairedAt": "2026-12-19T09:21:11+08:00",
     "version": "2.2.1"
   }
 }
