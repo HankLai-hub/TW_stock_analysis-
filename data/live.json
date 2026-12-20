@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T09:19:36+08:00",
+  "generatedAt": "2026-12-20T21:50:51+08:00",
   "runKind": "afterhours",
   "marketPhase": "週末／休市",
-  "nextExpected": "下一個排程約 48 分鐘後",
+  "nextExpected": "下一個夜間排程依 GitHub Actions 時程",
   "intradayFeed": {
     "state": "not_configured",
     "label": "盤中授權資料源尚未設定",
@@ -75,7 +75,7 @@
       "source": "TAIFEX"
     },
     "margin": {
-      "value": "上市 N/A",
+      "value": "上市 4,219.64 億",
       "change": "上櫃 1,893,558 張",
       "asOf": "2026-12-18",
       "state": "official_afterhours",
@@ -134,14 +134,23 @@
       "asOf": "2026-12-18",
       "state": "official_afterhours",
       "source": "TWSE BFI82U"
+    },
+    "shortBalance": {
+      "value": "187,985 張",
+      "change": "較前日 +1,404 張",
+      "asOf": "2026-12-18",
+      "state": "official_afterhours",
+      "source": "TWSE MI_MARGN"
+    },
+    "borrowShortBalance": {
+      "value": "126.29 億股",
+      "change": "1071 檔加總；單位為股",
+      "asOf": "2026-12-18",
+      "state": "official_afterhours",
+      "source": "TWSE TWT93U"
     }
   },
-  "errors": [
-    {
-      "source": "TWSE margin market total",
-      "message": "fetch failed: https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=csv&selectType=MS: HTTP Error 307: Temporary Redirect"
-    }
-  ],
+  "errors": [],
   "sourceStatus": [
     {
       "name": "TWSE MI_INDEX",
@@ -205,9 +214,9 @@
     },
     {
       "name": "TWSE margin market total",
-      "state": "error",
-      "asOf": "",
-      "detail": "fetch failed: https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=csv&selectType=MS: HTTP Error 307: Temporary Redirect"
+      "state": "ok",
+      "asOf": "2026-12-18",
+      "detail": "融資金額(仟元)→億元"
     },
     {
       "name": "TPEx margin",
@@ -223,15 +232,15 @@
     },
     {
       "name": "TWSE V2.2.1 short balance",
-      "state": "error",
+      "state": "ok",
       "asOf": "2026-12-18",
-      "detail": "HTTP Error 307: Temporary Redirect"
+      "detail": "MI_MARGN market total"
     },
     {
       "name": "TWSE V2.2.1 securities-lending short balance",
-      "state": "error",
+      "state": "ok",
       "asOf": "2026-12-18",
-      "detail": "HTTP Error 307: Temporary Redirect"
+      "detail": "TWT93U per-security balances summed in shares"
     },
     {
       "name": "TWSE V2.2.1 sector strength",
@@ -386,7 +395,7 @@
     }
   ],
   "v22": {
-    "enrichedAt": "2026-12-19T09:21:13+08:00",
+    "enrichedAt": "2026-12-20T21:51:46+08:00",
     "version": "2.2.1"
   }
 }
