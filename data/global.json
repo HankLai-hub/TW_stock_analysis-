@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:04:49+08:00",
+  "generatedAt": "2026-12-21T21:31:01+08:00",
   "macro": {
     "us2y": {
       "value": 4.81,
@@ -97,31 +97,23 @@
       "asOf": "2026-12-15",
       "source": "U.S. EIA via FRED DCOILBRENTEU",
       "state": "official_secondary"
-    },
-    "wti": {
-      "value": 77.73,
-      "display": "$77.73",
-      "change": "-1.84%",
-      "asOf": "2026-12-15",
-      "source": "U.S. EIA via FRED DCOILWTICO",
-      "state": "official_secondary"
     }
   },
   "equity": {
     "sp500": {
+      "value": 7196.6,
+      "display": "7,196.60",
+      "change": "+3.19%",
+      "asOf": "2026-12-17",
+      "source": "FRED SP500",
+      "state": "official_secondary"
+    },
+    "nasdaq": {
       "display": "N/A",
       "change": "",
       "asOf": "N/A",
-      "source": "S&P 500",
+      "source": "Nasdaq Composite",
       "state": "authorization_required"
-    },
-    "nasdaq": {
-      "value": 24888.18,
-      "display": "24,888.18",
-      "change": "+1.92%",
-      "asOf": "2026-12-18",
-      "source": "FRED NASDAQCOM",
-      "state": "official_secondary"
     },
     "sox": {
       "value": 10194.41,
@@ -285,28 +277,28 @@
     {
       "name": "Federal Reserve monetary-policy RSS",
       "status": "ok",
-      "asOf": "2026-12-21T15:04:51+08:00"
+      "asOf": "2026-12-21T21:31:03+08:00"
     },
     {
       "name": "U.S. BLS RSS",
       "status": "ok",
-      "asOf": "2026-12-21T15:04:51+08:00"
+      "asOf": "2026-12-21T21:31:03+08:00"
     },
     {
       "name": "U.S. BLS official release calendar",
       "status": "ok",
-      "asOf": "2026-12-21T15:04:51+08:00"
+      "asOf": "2026-12-21T21:31:03+08:00"
     },
     {
       "name": "Federal Reserve FOMC calendar",
       "status": "ok",
-      "asOf": "2026-12-21T15:04:51+08:00"
+      "asOf": "2026-12-21T21:31:03+08:00"
     },
     {
       "name": "FRED EIA crude-oil fallback V2.2.1",
       "status": "ok",
       "asOf": "2026-12-15",
-      "detail": "Brent 2026-12-15; WTI 2026-12-15"
+      "detail": "Brent 2026-12-15"
     },
     {
       "name": "Federal Reserve FOMC calendar V2.2.1",
@@ -317,7 +309,11 @@
   ],
   "errors": [
     {
-      "source": "FRED sp500 fallback",
+      "source": "FRED WTI fallback",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "FRED nasdaq fallback",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -330,7 +326,7 @@
     "note": "V2.2.1 single-series recent-window fallback. Set FRED_EQUITY_FALLBACK=NO to keep S&P/Nasdaq as N/A."
   },
   "v221": {
-    "repairedAt": "2026-12-21T15:05:03+08:00",
+    "repairedAt": "2026-12-21T21:31:25+08:00",
     "version": "2.2.1"
   }
 }
