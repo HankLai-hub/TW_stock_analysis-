@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T09:38:07+08:00",
-  "runKind": "intraday",
-  "marketPhase": "盤中",
-  "nextExpected": "下一個排程約 29 分鐘後",
+  "generatedAt": "2026-12-21T13:58:17+08:00",
+  "runKind": "afterhours",
+  "marketPhase": "收盤資料產製中",
+  "nextExpected": "下一個排程約 1 小時 19 分鐘後",
   "intradayFeed": {
     "state": "not_configured",
-    "label": "授權盤中資料源尚未設定",
-    "note": "目前公開網站只顯示可驗證的官方盤後／日資料。"
+    "label": "盤中授權資料源尚未設定",
+    "note": "自動排程會每小時執行，但公開網站的盤中即時／延遲行情應使用具有重新散布權限的資料源。未設定前，盤中價位不以非授權抓取方式補值。"
   },
   "metrics": {
     "taiex": {
-      "value": "38,437.38",
-      "change": "+0.44%",
-      "asOf": "2026-12-18",
+      "value": "39,520.69",
+      "change": "+2.82%",
+      "asOf": "2026-12-21",
       "state": "official_close",
       "source": "TWSE"
     },
     "otc": {
       "value": "300.16",
-      "change": "-1.14%",
+      "change": "-1.14% · 本次抓取未更新",
       "asOf": "2026-12-18",
-      "state": "official_close",
+      "state": "stale",
       "source": "TPEx"
     },
     "turnover": {
@@ -32,11 +32,11 @@
       "source": "TWSE"
     },
     "breadth": {
-      "value": "987↑ / 824↓",
-      "change": "平盤 145",
-      "asOf": "2026-12-18",
+      "value": "868↑ / 157↓",
+      "change": "平盤 57",
+      "asOf": "2026-12-21",
       "state": "official_close",
-      "source": "TWSE/TPEx 股票"
+      "source": "TWSE 股票"
     },
     "usdTwd": {
       "value": "33.105",
@@ -57,8 +57,7 @@
       "change": "上市市場",
       "asOf": "2026-12-18",
       "state": "official_afterhours",
-      "source": "TWSE BFI82U",
-      "rawValueYi": 207.7086
+      "source": "TWSE"
     },
     "foreignTx": {
       "value": "-104,631 口",
@@ -76,81 +75,22 @@
     },
     "margin": {
       "value": "上市 4,219.64 億",
-      "change": "上櫃 1,893,558 張 · 本次抓取未更新",
+      "change": "上櫃 1,893,558 張",
       "asOf": "2026-12-18",
-      "state": "stale",
+      "state": "official_afterhours",
       "source": "TWSE / TPEx（不同單位）"
-    },
-    "foreignSpotOfficial": {
-      "value": "+207.71 億",
-      "change": "上市市場",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE BFI82U",
-      "rawValueYi": 207.7086
-    },
-    "trustSpot": {
-      "value": "-10.82 億",
-      "change": "上市市場",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE BFI82U",
-      "rawValueYi": -10.8247
-    },
-    "investmentTrust": {
-      "value": "-10.82 億",
-      "change": "上市市場",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE BFI82U",
-      "rawValueYi": -10.8247
-    },
-    "dealerSpot": {
-      "value": "+17.81 億",
-      "change": "自行 +29.38 億 / 避險 -11.57 億",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE BFI82U",
-      "rawValueYi": 17.8135
-    },
-    "dealer": {
-      "value": "+17.81 億",
-      "change": "自行 +29.38 億 / 避險 -11.57 億",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE BFI82U",
-      "rawValueYi": 17.8135
-    },
-    "dealerSelfSpot": {
-      "value": "+29.38 億",
-      "change": "自行買賣",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE BFI82U"
-    },
-    "dealerHedgeSpot": {
-      "value": "-11.57 億",
-      "change": "避險",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE BFI82U"
-    },
-    "shortBalance": {
-      "value": "187,985 張",
-      "change": "較前日 +1,404 張",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE MI_MARGN"
-    },
-    "borrowShortBalance": {
-      "value": "126.29 億股",
-      "change": "1071 檔加總；單位為股",
-      "asOf": "2026-12-18",
-      "state": "official_afterhours",
-      "source": "TWSE TWT93U"
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "TPEx daily trading index",
+      "message": "OpenAPI: TPEx OpenAPI latest date 2026-12-18 is not same-day target 2026-12-21; fallback: fetch failed: https://wwwov.tpex.org.tw/web/stock/aftertrading/daily_trading_index/st41_result.php?l=zh-tw&d=115%2F12&o=json: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "source": "TWSE V2.2.1 institutional totals",
+      "message": "BFI82U official JSON unavailable"
+    }
+  ],
   "sourceStatus": [
     {
       "name": "TWSE MI_INDEX",
@@ -171,10 +111,28 @@
       "detail": ""
     },
     {
-      "name": "TPEx daily trading index",
+      "name": "TWSE same-day TAIEX",
       "state": "ok",
-      "asOf": "2026-12-18",
-      "detail": "OpenAPI"
+      "asOf": "2026-12-21",
+      "detail": "date-targeted official RWD"
+    },
+    {
+      "name": "TWSE same-day breadth",
+      "state": "ok",
+      "asOf": "2026-12-21",
+      "detail": "date-targeted official RWD"
+    },
+    {
+      "name": "TWSE same-day turnover",
+      "state": "pending",
+      "asOf": "",
+      "detail": "TWSE targeted turnover row not found for 2026-12-21"
+    },
+    {
+      "name": "TPEx daily trading index",
+      "state": "error",
+      "asOf": "",
+      "detail": "OpenAPI: TPEx OpenAPI latest date 2026-12-18 is not same-day target 2026-12-21; fallback: fetch failed: https://wwwov.tpex.org.tw/web/stock/aftertrading/daily_trading_index/st41_result.php?l=zh-tw&d=115%2F12&o=json: <urlopen error [Errno -2] Name or service no"
     },
     {
       "name": "TPEx market highlight",
@@ -207,171 +165,152 @@
       "detail": ""
     },
     {
-      "name": "TWSE V2.2.1 institutional totals",
+      "name": "TWSE BFI82U",
       "state": "ok",
       "asOf": "2026-12-18",
-      "detail": "BFI82U foreign / trust / dealer self+hedge"
+      "detail": "official JSON"
+    },
+    {
+      "name": "TWSE margin market total",
+      "state": "ok",
+      "asOf": "2026-12-18",
+      "detail": "融資金額(仟元)→億元"
+    },
+    {
+      "name": "TPEx margin",
+      "state": "ok",
+      "asOf": "2026-12-18",
+      "detail": "OpenAPI per-security financing balance; official unit 張"
+    },
+    {
+      "name": "TWSE same-day BFI82U",
+      "state": "pending",
+      "asOf": "",
+      "detail": "BFI82U official JSON unavailable"
+    },
+    {
+      "name": "TWSE same-day margin",
+      "state": "pending",
+      "asOf": "",
+      "detail": "MI_MARGN returned unknown, expected 2026-12-21"
+    },
+    {
+      "name": "TWSE V2.2.1 institutional totals",
+      "state": "error",
+      "asOf": "2026-12-21",
+      "detail": "BFI82U official JSON unavailable"
     },
     {
       "name": "TWSE V2.2.1 short balance",
-      "state": "ok",
-      "asOf": "2026-12-18",
-      "detail": "MI_MARGN market total"
+      "state": "error",
+      "asOf": "2026-12-21",
+      "detail": "TWSE market short-balance row not found"
     },
     {
       "name": "TWSE V2.2.1 securities-lending short balance",
-      "state": "ok",
-      "asOf": "2026-12-18",
-      "detail": "TWT93U per-security balances summed in shares"
+      "state": "error",
+      "asOf": "2026-12-21",
+      "detail": "TWT93U rows/columns not recognized"
     },
     {
       "name": "TWSE V2.2.1 sector strength",
       "state": "ok",
-      "asOf": "2026-12-18",
-      "detail": "7 verified price-strength series; no fabricated industry fund-flow"
+      "asOf": "2026-12-21",
+      "detail": "6 verified price-strength series; no fabricated industry fund-flow"
     }
   ],
   "risk": {
-    "score": 41.7,
-    "label": "偏空",
-    "confidence": 78,
+    "score": 84.3,
+    "label": "Risk-On",
+    "confidence": 38,
     "components": [
       {
         "name": "TAIEX",
-        "score": 55.3,
+        "score": 83.8,
         "weight": 18,
-        "reason": "收盤 +0.44%"
-      },
-      {
-        "name": "櫃買",
-        "score": 38.6,
-        "weight": 12,
-        "reason": "收盤 -1.14%"
-      },
-      {
-        "name": "臺指期",
-        "score": 55.7,
-        "weight": 10,
-        "reason": "TX +0.57%"
+        "reason": "收盤 +2.82%"
       },
       {
         "name": "市場廣度",
-        "score": 54.5,
+        "score": 84.7,
         "weight": 20,
-        "reason": "上漲比 54.5%"
-      },
-      {
-        "name": "外資TX",
-        "score": 8.1,
-        "weight": 18,
-        "reason": "-104,631 口"
+        "reason": "上漲比 84.7%"
       }
     ],
     "drivers": [
       {
-        "name": "外資TX",
-        "direction": "negative",
-        "reason": "-104,631 口",
-        "score": 8.1
-      },
-      {
-        "name": "櫃買",
-        "direction": "negative",
-        "reason": "收盤 -1.14%",
-        "score": 38.6
+        "name": "市場廣度",
+        "direction": "positive",
+        "reason": "上漲比 84.7%",
+        "score": 84.7
       },
       {
         "name": "TAIEX",
         "direction": "positive",
-        "reason": "收盤 +0.44%",
-        "score": 55.3
-      },
-      {
-        "name": "市場廣度",
-        "direction": "neutral",
-        "reason": "上漲比 54.5%",
-        "score": 54.5
+        "reason": "收盤 +2.82%",
+        "score": 83.8
       }
     ],
     "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
-  },
-  "institutionalFlow": {
-    "asOf": "2026-12-18",
-    "source": "TWSE BFI82U",
-    "foreign": 20770858207.0,
-    "trust": -1082472535.0,
-    "dealer_self": 2938250823.0,
-    "dealer_hedge": -1156898395.0,
-    "dealer_total": 1781352428.0
   },
   "sectorPerformance": [
     {
       "name": "半導體",
       "officialName": "半導體類指數",
-      "changePct": 0.98,
-      "relativePctPoint": 0.54,
-      "indexValue": 1317.88,
-      "asOf": "2026-12-18",
+      "changePct": 3.51,
+      "relativePctPoint": 0.69,
+      "indexValue": 1364.18,
+      "asOf": "2026-12-21",
       "source": "TWSE MI_INDEX (type=IND)"
     },
     {
       "name": "電子零組件",
       "officialName": "電子零組件類指數",
-      "changePct": -2.03,
-      "relativePctPoint": -2.4699999999999998,
-      "indexValue": 592.79,
-      "asOf": "2026-12-18",
+      "changePct": 1.6,
+      "relativePctPoint": -1.2199999999999998,
+      "indexValue": 602.25,
+      "asOf": "2026-12-21",
       "source": "TWSE MI_INDEX (type=IND)"
     },
     {
       "name": "金融",
       "officialName": "金融保險類指數",
-      "changePct": -0.59,
-      "relativePctPoint": -1.03,
-      "indexValue": 2953.43,
-      "asOf": "2026-12-18",
+      "changePct": 1.44,
+      "relativePctPoint": -1.38,
+      "indexValue": 2996.1,
+      "asOf": "2026-12-21",
       "source": "TWSE MI_INDEX (type=IND)"
     },
     {
       "name": "航運",
       "officialName": "航運類指數",
-      "changePct": -0.4,
-      "relativePctPoint": -0.8400000000000001,
-      "indexValue": 204.66,
-      "asOf": "2026-12-18",
+      "changePct": 3.85,
+      "relativePctPoint": 1.0300000000000002,
+      "indexValue": 212.54,
+      "asOf": "2026-12-21",
       "source": "TWSE MI_INDEX (type=IND)"
     },
     {
       "name": "資訊服務",
       "officialName": "資訊服務類指數",
-      "changePct": -0.32,
-      "relativePctPoint": -0.76,
-      "indexValue": 269.3,
-      "asOf": "2026-12-18",
+      "changePct": 7.16,
+      "relativePctPoint": 4.34,
+      "indexValue": 288.59,
+      "asOf": "2026-12-21",
       "source": "TWSE MI_INDEX (type=IND)"
     },
     {
       "name": "電子工業",
       "officialName": "電子工業類指數",
-      "changePct": 0.68,
-      "relativePctPoint": 0.24000000000000005,
-      "indexValue": 2397.44,
-      "asOf": "2026-12-18",
+      "changePct": 3.11,
+      "relativePctPoint": 0.29000000000000004,
+      "indexValue": 2472.03,
+      "asOf": "2026-12-21",
       "source": "TWSE MI_INDEX (type=IND)"
-    },
-    {
-      "name": "櫃買（中小型代理）",
-      "officialName": "櫃買指數",
-      "changePct": -1.14,
-      "relativePctPoint": -1.5799999999999998,
-      "indexValue": 300.16,
-      "asOf": "2026-12-18",
-      "source": "TPEx",
-      "proxy": true
     }
   ],
   "v22": {
-    "enrichedAt": "2026-12-21T09:39:34+08:00",
+    "enrichedAt": "2026-12-21T13:59:56+08:00",
     "version": "2.2.1"
   }
 }
