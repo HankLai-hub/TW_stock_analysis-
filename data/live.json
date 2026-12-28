@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T11:27:53+08:00",
+  "generatedAt": "2026-12-28T15:54:22+08:00",
   "runKind": "intraday",
-  "marketPhase": "盤中",
-  "nextExpected": "下一個排程約 40 分鐘後",
+  "marketPhase": "盤後",
+  "nextExpected": "下一個排程約 2 小時 23 分鐘後",
   "intradayFeed": {
     "state": "not_configured",
     "label": "授權盤中資料源尚未設定",
@@ -32,11 +32,11 @@
       "source": "TWSE"
     },
     "breadth": {
-      "value": "1128↑ / 625↓",
-      "change": "平盤 194",
+      "value": "651↑ / 321↓",
+      "change": "平盤 105",
       "asOf": "2026-12-24",
       "state": "official_close",
-      "source": "TWSE/TPEx 股票"
+      "source": "TWSE 股票"
     },
     "usdTwd": {
       "value": "33.043",
@@ -54,9 +54,9 @@
     },
     "foreignSpot": {
       "value": "+253.00 億",
-      "change": "上市市場 · 本次抓取未更新",
+      "change": "上市市場",
       "asOf": "2026-12-24",
-      "state": "stale",
+      "state": "official_afterhours",
       "source": "TWSE BFI82U",
       "rawValueYi": 252.9986
     },
@@ -76,10 +76,64 @@
     },
     "margin": {
       "value": "上市 4,203.95 億",
-      "change": "上櫃 1,918,491 張 · 本次抓取未更新",
+      "change": "上櫃 1,918,491 張 · 本次抓取未更新 · 本次抓取未更新",
       "asOf": "2026-12-24",
       "state": "stale",
       "source": "TWSE / TPEx（不同單位）"
+    },
+    "foreignSpotOfficial": {
+      "value": "+253.00 億",
+      "change": "上市市場",
+      "asOf": "2026-12-24",
+      "state": "official_afterhours",
+      "source": "TWSE BFI82U",
+      "rawValueYi": 252.9986
+    },
+    "trustSpot": {
+      "value": "-49.90 億",
+      "change": "上市市場",
+      "asOf": "2026-12-24",
+      "state": "official_afterhours",
+      "source": "TWSE BFI82U",
+      "rawValueYi": -49.8967
+    },
+    "investmentTrust": {
+      "value": "-49.90 億",
+      "change": "上市市場",
+      "asOf": "2026-12-24",
+      "state": "official_afterhours",
+      "source": "TWSE BFI82U",
+      "rawValueYi": -49.8967
+    },
+    "dealerSpot": {
+      "value": "+20.69 億",
+      "change": "自行 +14.51 億 / 避險 +6.18 億",
+      "asOf": "2026-12-24",
+      "state": "official_afterhours",
+      "source": "TWSE BFI82U",
+      "rawValueYi": 20.6888
+    },
+    "dealer": {
+      "value": "+20.69 億",
+      "change": "自行 +14.51 億 / 避險 +6.18 億",
+      "asOf": "2026-12-24",
+      "state": "official_afterhours",
+      "source": "TWSE BFI82U",
+      "rawValueYi": 20.6888
+    },
+    "dealerSelfSpot": {
+      "value": "+14.51 億",
+      "change": "自行買賣",
+      "asOf": "2026-12-24",
+      "state": "official_afterhours",
+      "source": "TWSE BFI82U"
+    },
+    "dealerHedgeSpot": {
+      "value": "+6.18 億",
+      "change": "避險",
+      "asOf": "2026-12-24",
+      "state": "official_afterhours",
+      "source": "TWSE BFI82U"
     },
     "shortBalance": {
       "value": "240,891 張",
@@ -98,8 +152,8 @@
   },
   "errors": [
     {
-      "source": "TWSE V2.2.1 institutional totals",
-      "message": "<urlopen error [Errno -2] Name or service not known>"
+      "source": "TPEx market highlight",
+      "message": "fetch failed: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes: The read operation timed out"
     }
   ],
   "sourceStatus": [
@@ -129,9 +183,9 @@
     },
     {
       "name": "TPEx market highlight",
-      "state": "ok",
-      "asOf": "2026-12-24",
-      "detail": "OpenAPI close-quotes derived stock breadth"
+      "state": "error",
+      "asOf": "",
+      "detail": "fetch failed: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes: The read operation timed out"
     },
     {
       "name": "CBC USD/TWD",
@@ -159,9 +213,9 @@
     },
     {
       "name": "TWSE V2.2.1 institutional totals",
-      "state": "error",
+      "state": "ok",
       "asOf": "2026-12-24",
-      "detail": "<urlopen error [Errno -2] Name or service not known>"
+      "detail": "BFI82U foreign / trust / dealer self+hedge"
     },
     {
       "name": "TWSE V2.2.1 short balance",
@@ -183,7 +237,7 @@
     }
   ],
   "risk": {
-    "score": 53.6,
+    "score": 54.3,
     "label": "Neutral",
     "confidence": 78,
     "components": [
@@ -207,9 +261,9 @@
       },
       {
         "name": "市場廣度",
-        "score": 64.3,
+        "score": 67.0,
         "weight": 20,
-        "reason": "上漲比 64.3%"
+        "reason": "上漲比 67.0%"
       },
       {
         "name": "外資TX",
@@ -234,8 +288,8 @@
       {
         "name": "市場廣度",
         "direction": "positive",
-        "reason": "上漲比 64.3%",
-        "score": 64.3
+        "reason": "上漲比 67.0%",
+        "score": 67.0
       },
       {
         "name": "臺指期",
@@ -245,6 +299,15 @@
       }
     ],
     "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
+  },
+  "institutionalFlow": {
+    "asOf": "2026-12-24",
+    "source": "TWSE BFI82U",
+    "foreign": 25299859370.0,
+    "trust": -4989672547.0,
+    "dealer_self": 1450511336.0,
+    "dealer_hedge": 618372445.0,
+    "dealer_total": 2068883781.0
   },
   "sectorPerformance": [
     {
@@ -313,7 +376,7 @@
     }
   ],
   "v22": {
-    "enrichedAt": "2026-12-28T11:29:17+08:00",
+    "enrichedAt": "2026-12-28T15:56:22+08:00",
     "version": "2.2.1"
   }
 }
