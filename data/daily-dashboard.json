@@ -1,31 +1,31 @@
 {
   "schemaVersion": "2.2.1",
-  "generatedAt": "2026-12-31T23:18:45+08:00",
+  "generatedAt": "2027-01-01T05:36:05+08:00",
   "meta": {
     "reportType": "每日盤前分析",
-    "title": "2026/12/31 台股盤前作戰儀表板 V2.2.1",
-    "updatedAt": "2026/12/31 23:19",
+    "title": "2027/01/01 台股盤前作戰儀表板 V2.2.1",
+    "updatedAt": "2027/01/01 05:36",
     "timezone": "Asia/Taipei",
     "twDate": "2026-12-31",
     "usDate": "2026-12-31",
-    "dataStatus": "自動日報｜Single Source of Truth｜2 stale / 0 N/A"
+    "dataStatus": "自動日報｜Single Source of Truth｜2 stale / 1 N/A"
   },
   "score": 49.0,
   "scoreLabel": "Neutral",
   "confidence": "72%",
-  "regime": "Risk-Off",
+  "regime": "資料不足",
   "headline": "市場多空分歧，指數與資金訊號尚未形成一致方向。",
   "quickTake": [
     "價格面：TAIEX -0.62%、櫃買 +0.75%。",
     "法人曝險：外資現貨 -215 億；外資 TX -104,552 口（資料至 2026-12-30，不納入今日方向）。",
     "市場廣度：上漲家數占漲跌家數約 60.2%，廣度偏強。",
-    "全球宏觀：美10Y 5.06%、Brent $88.09、CPI 3.7% YoY；全球宏觀 Risk-Off 12分。"
+    "全球宏觀：Brent $88.09；全球宏觀 資料不足。"
   ],
   "kpis": [
     {
       "label": "全球環境",
-      "value": "Risk-Off",
-      "tone": "bad",
+      "value": "資料不足",
+      "tone": "warn",
       "note": "跨資產訊號分歧"
     },
     {
@@ -56,13 +56,13 @@
       "label": "資料稽核",
       "value": "STALE",
       "tone": "bad",
-      "note": "N/A 0 項"
+      "note": "N/A 1 項"
     }
   ],
   "marketThemes": [
     {
       "rank": 1,
-      "tone": "bad",
+      "tone": "warn",
       "weight": "高權重",
       "title": "全球金融條件與能源風險",
       "chain": [
@@ -120,17 +120,17 @@
     },
     {
       "name": "SOX",
-      "value": "9,431.98",
-      "change": "-0.63%",
+      "value": "9,339.92",
+      "change": "-1.60%",
       "tone": "bad",
       "note": "資料日 2026-12-31"
     },
     {
       "name": "US 10Y",
-      "value": "5.06%",
-      "change": "-1 bp",
-      "tone": "bad",
-      "note": "U.S. Treasury · 2026-12-30"
+      "value": "N/A",
+      "change": "",
+      "tone": "neutral",
+      "note": "N/A · N/A"
     },
     {
       "name": "Brent",
@@ -159,10 +159,10 @@
     {
       "rank": 2,
       "name": "美國 10Y",
-      "value": "5.06%",
+      "value": "N/A",
       "tone": "neutral",
       "why": "長天期殖利率是高估值科技股的重要折現率變數。",
-      "trigger": "有效跌回 5% 下或進一步上行，需同步重估估值壓力。｜資料日 2026-12-30"
+      "trigger": "有效跌回 5% 下或進一步上行，需同步重估估值壓力。｜資料日 N/A"
     },
     {
       "rank": 3,
@@ -191,12 +191,103 @@
   ],
   "news": [
     {
+      "category": "能源",
+      "time": "2027-01-01 01:59",
+      "impact": 5,
+      "title": "Oil Pares Gains as Traders Weigh Oman-Iran Talks - EnergyNow.com",
+      "fact": "Oil Pares Gains as Traders Weigh Oman-Iran Talks - EnergyNow.com",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 能源航運",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkRDMFpXeE42Qm9QVHJRRG9GYkVKMm44QnBJZmVLUHZXZXRkWUI0VUQ2ZUEwX1BXVm9FYjZtMk5hTVhHdWlBZ2twN2tFN21xaUg0NGpxTG90dEQ1ZlhfNnJhZkc2NURoVVJXVTVjOXVkV0FZZWQ4WTQ1TTVpZE5RMVV0bG55Zw?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "能源",
+      "time": "2027-01-01 01:13",
+      "impact": 5,
+      "title": "Why Is the Stock Market Down Today? Oil Jumps 6% and the 10-Year Yield Tops 5.1% - FinanceFeeds",
+      "fact": "Why Is the Stock Market Down Today? Oil Jumps 6% and the 10-Year Yield Tops 5.1% - FinanceFeeds",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 總體市場",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWJxV0tIUzE1emVQM21fdHItdFlvLURxMFFuSExSSGhlZ3R5WWk4eTBUYmxUMGtiOUtmRHVMc3RSakxnNmZpUDVhRnV1dXB4WFN0bTlOa28wZmdEYUdsR0FuR1dwR0xLOFJmMElGbnZVRUFpa3J3TVNJbEc2TncyMFl1Q2VaVUVRcFNfWDBaVUh3dmVhRTcxWE03ZHlUQldNdlVfaVB3?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "地緣政治",
+      "time": "2026-12-31 23:43",
+      "impact": 4,
+      "title": "As Lithuania Leads the EU Council, Rising Russian Activity in Kaliningrad Raises Regional Concerns - Latin Times",
+      "fact": "As Lithuania Leads the EU Council, Rising Russian Activity in Kaliningrad Raises Regional Concerns - Latin Times",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 歐洲安全",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2FsYWRsTXB0ZmRRcnRGUlNCRGJnQ0pubGdURFItcUh5QVM3NkxseXVIUjkwdlpnR1RTY1I5Vjh2My1VMWNEc1VNUGRJYlhuSlNDS2I1NmNLZFBQcmpJcHFDT0tfMzZLclQ5VTF0cEJxbVZvQXptQl9qTjB1czg0MWo0WWc?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "能源",
+      "time": "2026-12-31 23:15",
+      "impact": 5,
+      "title": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption - EnergyNow.com",
+      "fact": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption - EnergyNow.com",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 能源航運",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "能源",
+      "time": "2026-12-31 23:15",
+      "impact": 5,
+      "title": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock - EnergyNow.com",
+      "fact": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock - EnergyNow.com",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 能源航運",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "貨幣政策",
+      "time": "2026-12-31 23:07",
+      "impact": 5,
+      "title": "Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027? - CryptoRank",
+      "fact": "Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027? - CryptoRank",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過利率、美元、殖利率曲線與科技股估值傳導至台股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 總體市場",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWtKZ3lYM3VEYmFoM1ZkNklYd2RGTW1YWDVJUEJQUDJualdUWFI3bUJycm1VU2Jfc2tQbXBSZTQ5TDZvSGdYWXRhemFVcDFCdUFpdWYtTzdLaFJNVnpBN2JaUm9mR0VENU5fc2FEb1FEbVl2ZlhQZ0VuSlBRZkdZWV90dVkxeDE5ZXdkMHZkUFBiR0FSVnlwQ3V4MkFpbWxOM0luYURXNTNGX0pOLWxpYXhIQ2NWQUNtc0U5TUNQSU5KM19v?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "能源",
+      "time": "2026-12-31 23:05",
+      "impact": 5,
+      "title": "Oil benchmarks head for strongest annual gains since 2021 amid Middle East tensions - Businessamlive",
+      "fact": "Oil benchmarks head for strongest annual gains since 2021 amid Middle East tensions - Businessamlive",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 能源航運",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXM0MnFueWpua2ViSjVITmdFMnVrYTRiZE91Vnkzdlc4ZDhKckU5cmdwRkZjcEtYVHlpMjE2d3ZPUUw1ZHM2cDFsOGIwejB5Qkw2eVNyZURIeFNRdkx4aHI2M3hOXzN2aGVqS1J4bWtOcmVuU0VqUkstakF4cm1JOFVZTTJZRnNydVFMZWlMNnRQaTg2Vm1id2FrVkN0T192eGJDNzRQa0hHbmpoY28wVw?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
       "category": "半導體",
       "time": "2026-12-31 21:00",
       "impact": 3,
       "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
       "fact": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "影響台灣電子權值、AI 供應鏈與半導體風險偏好。",
       "sourceKeys": [],
       "source": "Google News discovery · 總體市場",
@@ -209,7 +300,7 @@
       "impact": 5,
       "title": "Russia moves to restore World War II-era airfields near Estonian border, minister says - The Kyiv Independent",
       "fact": "Russia moves to restore World War II-era airfields near Estonian border, minister says - The Kyiv Independent",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
       "sourceKeys": [],
       "source": "Google News discovery · 歐洲安全",
@@ -222,7 +313,7 @@
       "impact": 3,
       "title": "TSMC’s Arizona insurance policy comes with a high premium - East Asia Forum",
       "fact": "TSMC’s Arizona insurance policy comes with a high premium - East Asia Forum",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "影響台灣電子權值、AI 供應鏈與半導體風險偏好。",
       "sourceKeys": [],
       "source": "Google News discovery · 半導體",
@@ -235,7 +326,7 @@
       "impact": 4,
       "title": "Lithuania takes over EU Council presidency, prioritizes security and defense - ssbulten.com.tr",
       "fact": "Lithuania takes over EU Council presidency, prioritizes security and defense - ssbulten.com.tr",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
       "sourceKeys": [],
       "source": "Google News discovery · 歐洲安全",
@@ -248,7 +339,7 @@
       "impact": 3,
       "title": "今年度加權股價指數漲幅為34.08%，上市股票總市值增加33兆114.32億元，外資及陸資賣超為3兆5,080.44億元",
       "fact": "今年度加權股價指數漲幅為34.08%，上市股票總市值增加33兆114.32億元，外資及陸資賣超為3兆5,080.44億元",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -261,7 +352,7 @@
       "impact": 3,
       "title": "本週發行量加權股價指數漲幅約為2.09%，上市股票總市值達127.37兆元",
       "fact": "本週發行量加權股價指數漲幅約為2.09%，上市股票總市值達127.37兆元",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -274,7 +365,7 @@
       "impact": 3,
       "title": "116年第1季得為上市認購（售）權證（含牛熊證）之標的證券",
       "fact": "116年第1季得為上市認購（售）權證（含牛熊證）之標的證券",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -287,7 +378,7 @@
       "impact": 3,
       "title": "仲恩生醫 (證券代號：7729)採競價拍賣方式辦理承銷，於今(1231)日順利完成",
       "fact": "仲恩生醫 (證券代號：7729)採競價拍賣方式辦理承銷，於今(1231)日順利完成",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -300,7 +391,7 @@
       "impact": 3,
       "title": "債券ETF停徵證交稅再延長10年，主動式債券ETF同步納入適用範圍",
       "fact": "債券ETF停徵證交稅再延長10年，主動式債券ETF同步納入適用範圍",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -313,7 +404,7 @@
       "impact": 3,
       "title": "第一金投信募集發行之第一金全球加密科技ETF，自116年1月5日起掛牌上市，並得辦理融資融券",
       "fact": "第一金投信募集發行之第一金全球加密科技ETF，自116年1月5日起掛牌上市，並得辦理融資融券",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -326,7 +417,7 @@
       "impact": 5,
       "title": "Expect Putin to test Nato’s Article 5 in 2027. Europe needs to be ready - The Independent",
       "fact": "Expect Putin to test Nato’s Article 5 in 2027. Europe needs to be ready - The Independent",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
       "sourceKeys": [],
       "source": "Google News discovery · 歐洲安全",
@@ -339,7 +430,7 @@
       "impact": 3,
       "title": "證交所推動116年證券市場制度精進，聚焦企業價值提升、永續發展及創新板改革",
       "fact": "證交所推動116年證券市場制度精進，聚焦企業價值提升、永續發展及創新板改革",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -352,11 +443,24 @@
       "impact": 3,
       "title": "Stock futures decline as Wall Street heads into year-end - TradingView",
       "fact": "Stock futures decline as Wall Street heads into year-end - TradingView",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "Google News discovery · 總體市場",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOE11OGc5MVZ1SkJsSFJPbzNHZUdPdTBYUE55aGZBMmZ3NDktZk5aY0w0QmRsLXV6RGVjRUJTRjQxS2NLRkRCTmE0Wk9sOE1zMTRzWV9vaDBYWTloNEtkbGlpSDZ0UDBxWUZQdG5RN19IbDZjX2ZESVhJWmRfSTlGWnl6ODVLcXhVTXJ6UWFIcjJrb2pqSFNuWHVudHl1ZnRIV1E0cXRmX1BLQVd5RmxZRndBRWx0MFEyRTZV?oc=5",
+      "verification": "背景資訊／需查核原始來源"
+    },
+    {
+      "category": "地緣政治",
+      "time": "2026-12-31 16:52",
+      "impact": 5,
+      "title": "Radar talks expose Europe’s fragile missile shield against Russia - Asia Times",
+      "fact": "Radar talks expose Europe’s fragile missile shield against Russia - Asia Times",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
+      "sourceKeys": [],
+      "source": "Google News discovery · 歐洲安全",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWhEVEhCVmctcFAxOTdjY3ZsTXBQRzFpd0JWR29tUVNXWWpoeC0wVTkzWjN2QWtpcklqME14dGltb1BjeDVRMDQ2T1FyVEo3ZmFJaVItU183ZlhQVVQwa0Y5U2ZuMjQ2aVlEN3BjaG1jQTVsYjJZX0QyS045LXMzZ2RHVnhOOVhobFc4N1p5VHVvdmFuSWtyZ0xyMA?oc=5",
       "verification": "背景資訊／需查核原始來源"
     },
     {
@@ -365,7 +469,7 @@
       "impact": 3,
       "title": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal - The Economic Times",
       "fact": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal - The Economic Times",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "影響台灣電子權值、AI 供應鏈與半導體風險偏好。",
       "sourceKeys": [],
       "source": "Google News discovery · 總體市場",
@@ -378,7 +482,7 @@
       "impact": 3,
       "title": "Europe’s rearmament in 2026: lots of workout, not much muscle - EU Perspectives",
       "fact": "Europe’s rearmament in 2026: lots of workout, not much muscle - EU Perspectives",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "Google News discovery · 歐洲安全",
@@ -391,11 +495,11 @@
       "impact": 5,
       "title": "Oil prices jump 4% amid mounting Middle East supply concerns - Anadolu Ajansı",
       "fact": "Oil prices jump 4% amid mounting Middle East supply concerns - Anadolu Ajansı",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
       "sourceKeys": [],
       "source": "Google News discovery · 能源航運",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVV9CQjM2cVFpR2g0aUxwaDZkR1JsNFZPMFFqb0tZNnZCU0lIUk53a29hYkgzcHV1UWhGckYtTDl4MjBVTlRkSDdMLVdUc185eXFuR25QRVkxbGMybi1NT3dFZmpIX2lDRHFMWHFfS1k3bC0zQW9kenRBdm5VYldqZTZibnVabXgtaTJ1ME16SlY5ZW9OcWtuTWtoUy1mRUdGR0s0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVV9CQjM2cVFpR2g0aUxwaDZkR1JsNFZPMFFqb0tZNnZCU0lIUk53a29hYkgzcHV1UWhGckYtTDl4MjBVTlRkSDdMLVdUc185eXFuR25QRVkxbGMybi1NT3dFZmpIX2lDRHFMWHFfS1k3bC0zQW9kenRBdm5VYldqZTZibnVabXgtaTJ1ME16SlY5ZW9OcWtuTWtoUy1mRUdGR0s00gGrAUFVX3lxTE4zeTRXNkh4aXM3YVlNeng0ZHFsc24tUHhEaHBoOE5UcGhsUFVQeHE4cnQxc1BKX3ltdW1oamMzcFROMVE4WjhHZmh1M19FNko2NXByc253VG13SnU0QkZmejdFR2d1T0pqYjVETVduc0xHMEU4XzJVRHlaR3VORUpJcWtuSWVXVGwwZHpUdjRjM1hCd2l5NEJ4S3M5SzNZdWU4RnltY2VRd2dENA?oc=5",
       "verification": "背景資訊／需查核原始來源"
     },
     {
@@ -404,7 +508,7 @@
       "impact": 3,
       "title": "「臺北最大新年籤」明晚現身101！臺灣創新板巨型光雕秀元旦登場",
       "fact": "「臺北最大新年籤」明晚現身101！臺灣創新板巨型光雕秀元旦登場",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -417,7 +521,7 @@
       "impact": 3,
       "title": "證交所公布115年度機構投資人盡職治理資訊揭露較佳名單，鼓勵機構投資人落實盡職治理",
       "fact": "證交所公布115年度機構投資人盡職治理資訊揭露較佳名單，鼓勵機構投資人落實盡職治理",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
       "sourceKeys": [],
       "source": "TWSE",
@@ -430,24 +534,11 @@
       "impact": 4,
       "title": "Europeans Still Expect America to Battle Russia to Protect Them - The American Conservative",
       "fact": "Europeans Still Expect America to Battle Russia to Protect Them - The American Conservative",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
       "sourceKeys": [],
       "source": "Google News discovery · 歐洲安全",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckVQaWItVnlScHdaNlJVOUY3dE91NWlzeXd3ZndRYkNFNDJhaXB2X0FZaFJOWkJZVFV2RGxyM0NrY1lOMTZENnA1TWxPdERHWEVSRmdIYnQ3UHJnVmc0dFNxY19JMjdwTHp2emJBZDg4X1ZuQjJ2SUtId2V0X3JWeGlmSTFRbk9jcmsxNzYyTF9lZjlfRHNjMGsyVFFoLWFpVENSWHRCMA?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
-      "category": "能源",
-      "time": "2026-12-31 10:46",
-      "impact": 3,
-      "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data - Livemint",
-      "fact": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data - Livemint",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 總體市場",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQk5qbENiMi1DRDdxQmZibU9iaXJoMk5QaU5oNFBVT01tVTVUVU1icGV2UnpXbDJQVUdIVW1hQXNHbmR6Y0R5am0yR2FjSjlHdmtYNU53aGwtSXNaR3BqNlBNMU5ha0dtR0hWZjZvUFBkUXo3d0lwV1ZFRktrS0lXTmRQZ3R0eFRvLUNRbm9pa2NIRDRmc2pNOTdibF9ZSmRxS1V2SHJrY0tOT1VIVENIRWZPUE0zSVXSAbwBQVVfeXFMT0NfcFNVS2tIelV0WE9tdG5jUTZNWXZZQWxKRkRnMV9SRi1GTGtZS1hvcWxJdVJiYklmWGVGa2Y4X3JCMnBKRURqQVhwV2lMS1oxb2dmZzlYVDZBVGdGWlhRN3RiSVlmWkRyUGNsMHlEak96VWFLbzlpYnhhMUwzMUpxVGVCTmpyN25SZzFpdDQ5Y1NEMkxFQkMtLVcwYnctSU9EeFdyS0FaVWZyMTlOVTVxZmdPVldndUJPcG4?oc=5",
       "verification": "背景資訊／需查核原始來源"
     },
     {
@@ -456,7 +547,7 @@
       "impact": 5,
       "title": "“The Iran War Has Changed Gulf States’ Diplomatic Calculations”: China Makes Inroads into the US-Led Middle East Security Order - economy.ac",
       "fact": "“The Iran War Has Changed Gulf States’ Diplomatic Calculations”: China Makes Inroads into the US-Led Middle East Security Order - economy.ac",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
       "sourceKeys": [],
       "source": "Google News discovery · 能源航運",
@@ -467,13 +558,13 @@
       "category": "地緣政治",
       "time": "2026-12-31 06:28",
       "impact": 5,
-      "title": "Fed Minutes Reinforce Puplava’s Biggest Warning for Stocks Heading Into 2027 - Financial Sense",
-      "fact": "Fed Minutes Reinforce Puplava’s Biggest Warning for Stocks Heading Into 2027 - Financial Sense",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "title": "Surging Treasury Yields, Hawkish Fed Reinforce Puplava’s Warning for Stocks Heading Into 2027 - Financial Sense",
+      "fact": "Surging Treasury Yields, Hawkish Fed Reinforce Puplava’s Warning for Stocks Heading Into 2027 - Financial Sense",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
       "sourceKeys": [],
       "source": "Google News discovery · 總體市場",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2drMkttbjJXcTNFTDBPZUd4bFJiSVFsREx0MHUta2pkdHJUUXVLVGtmU1A2U2htMjdkZkZDZ1dTNnlUNzJQY0pmR20tcU52RUFKVTFOdkEtU1lWMTY2Z1BsUnNtZWFiaVJJLWtOcVhrYXJicTdKRllaUlJaZGhIQ3ZyNV83TGp5dGtKX3RrZk50cm9KYzJTNDZJNmk2Y3hQWmlCV3dxRFhCcDNt?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRV9DekE2TU4wWVl5SVBhbG9IbE5NdzRIMVFuQUJITHpiTTFFR29YZ3hVcXNoWXExSGZLZ0VyRW41X1dNbF96dTVDYXBKcUFnVDVfdzMzZGgtUzVfbmZzTGNhZFFRRE50QVFtS3QyN0JOQ3NhaHkzNl9YSDBjLUtpSV9jNGtMQkdxWGlLd1o1UUdmWWoxMDZ0eTFyUFRIa3lkZzlwU0lWSFdZQnRpYVZrMzI1Y0N2VGNOSU5DX3Z3YWo3Zw?oc=5",
       "verification": "背景資訊／需查核原始來源"
     },
     {
@@ -482,102 +573,11 @@
       "impact": 5,
       "title": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls - Beinsure",
       "fact": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls - Beinsure",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
+      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -1.60%、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
       "twImpact": "主要透過利率、美元、殖利率曲線與科技股估值傳導至台股。",
       "sourceKeys": [],
       "source": "Google News discovery · 總體市場",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnFKX0lmRzBONTh3aTJNNW16d25HNElDdTFsQXNvd2ZNSlBMUk45b0U2QmpiWUEzcEJzZThaVGFqUGVvam1ST0VhM0hXamQtRU5xZ1B5eXRuYkpJdGtKdFVWeXlLOE54RzROMzhGQURLdHRhNEoxRGdMc3AzZERsSFFzLTlwb0tWdktXdFVpNGMzVk1kLVBpY3owZkFRZ2xWaVlCUWZSNHMwdC1nd3gw?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
-      "category": "總體市場",
-      "time": "2026-12-31 03:41",
-      "impact": 3,
-      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. - MarketWatch",
-      "fact": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. - MarketWatch",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "先觀察市場價格、外資與匯率反應，不以單一新聞直接推導台股方向。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 總體市場",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS0JqLVlfMm5IYWFQeTQwYXZDQnpEaFhyanFhVlpIQjhYNnFpaVF3ZnBZOTZJZlhvSFlCVUFzZWI3R19pTURHMzNhblJNa0p5RDhBYWNzUS04MU8tQ1o5dlNJWmhMbEJxZHBNajZqNU1oVnJVVTB1RkZ3WFc0VXZYMWlXSEtMN2dGODdUdjhXZjFBano0Z3VPbkZ3bFBkb3l4Z2FXVWFNWkNsWXNrZFZnaHFTMXlkSVRobG1TQXNBOUg2ejQtUk5GSWRpajQxSU5DRjRKSE4wWEdhazVkMFRMR2dZOGVUd3BNZFl2V1hyTjlrd2dLRjJDS2lFZnE5VS14d1JtYkdHWndUeU1v?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
-      "category": "貨幣政策",
-      "time": "2026-12-31 03:00",
-      "impact": 4,
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "fact": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "主要透過美債殖利率、美元與科技股估值影響台股。",
-      "sourceKeys": [],
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "verification": "官方來源"
-    },
-    {
-      "category": "地緣政治",
-      "time": "2026-12-31 01:55",
-      "impact": 5,
-      "title": "'Almost All Chips Are Made in China (Taiwan!),' Says Donald Trump. TSMC Is Up 14% This Year as He Lets a China Chip Bill Move Forward - 24/7 Wall St.",
-      "fact": "'Almost All Chips Are Made in China (Taiwan!),' Says Donald Trump. TSMC Is Up 14% This Year as He Lets a China Chip Bill Move Forward - 24/7 Wall St.",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 半導體",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdmRrZ0lDRkNST3hzOVhja0tDV0U2TlYyc0tERXowd0UwclV4RGV6aWh1N0FEVDI5cW1qT3Q4VzJ2Q29wQnJBdjQzS0htOXdWUngybFp2cnNUU0pFOUJqRjQweGlXOE5fQUloTm9VTGQwNlpZalBtd0xCVXRYOVNLMGVrVDRJRU5JaFJEeDZBMkZGU0pqUmw0aHRHMjFDUjlodVBPM1c0NmluTk9GWklxS3VPV0wya3ZJUXhNblJZcGloSl81cUltcnVuYXhlYjktd0hBU2hIekJ1dG55Q1VneVhqcm55NGJ3UDRFMWJoVHpvNXVIWFVTNjc0d2xJQQ?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
-      "category": "地緣政治",
-      "time": "2026-12-31 00:18",
-      "impact": 5,
-      "title": "How far will Russia push NATO on Europe's northern frontier? - AzerNews",
-      "fact": "How far will Russia push NATO on Europe's northern frontier? - AzerNews",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "觀察能源、航運、國防支出與全球風險溢酬，並追蹤美債與美元是否同步升溫。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 歐洲安全",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HWm83X3VLZllQdlhtWmJGNmxSc2pJSVBIbTNKTDNETDBncU5ZbGs0d1N2dHVSY2dFVmw3ejlFSGl4a3pfRHF6MUlvWTRLdFNjTExoQUVwRQ?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
-      "category": "能源",
-      "time": "2026-12-30 22:04",
-      "impact": 5,
-      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
-      "fact": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 能源航運",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU0VXLWs0YWlqdnc2dFQwb19TOHJlQWlmYWZfbXVrakc4QkxIWlVnM0ZpZElXTHlRY0JydEpGSWdmVE93UHNkdGJWeHdaUUk4Rm9nSzZvd09DaHVKRUhUQlVtcw?oc=5",
-      "verification": "背景資訊／需查核原始來源"
-    },
-    {
-      "category": "能源",
-      "time": "2026-12-30 22:00",
-      "impact": 5,
-      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
-      "fact": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
-      "sourceKeys": [],
-      "source": "EIA Today in Energy",
-      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
-      "verification": "官方來源"
-    },
-    {
-      "category": "能源",
-      "time": "2026-12-30 21:19",
-      "impact": 5,
-      "title": "Gulf of Oman Ship-to-Ship Oil Transfers Reach Limit as Saudi Exports Surge - EnergyNow.com",
-      "fact": "Gulf of Oman Ship-to-Ship Oil Transfers Reach Limit as Saudi Exports Surge - EnergyNow.com",
-      "reaction": "同期市場觀察：S&P 500 -0.84%、Nasdaq -0.83%、SOX -0.63%、美10Y -1 bp、Brent -2.24%、USD/TWD 33.088。僅為同一資料窗口的價格／利率快照，不代表該新聞造成上述變動。",
-      "twImpact": "主要透過油價、通膨預期與美債殖利率影響高估值科技股。",
-      "sourceKeys": [],
-      "source": "Google News discovery · 能源航運",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWlha0JwdzRNaUY0U0lBVmtCMlN0Q2R1X1VSekVTdzBGWl9TbVZOVkg1NldtWVF3eU1XeDhoaExTM281dXlDR25pNl96M0pLRkUwRGVOQkNpWVd6VlhOU21faW84dVJxOVBINUc4dU9pOG9QWm1vYVc1REplZFBicVJOUlZtYmdWOGdBZWF4U1Rhb2hJUFpBY0oxS2JKMUxXLW1ubFBtU0w?oc=5",
       "verification": "背景資訊／需查核原始來源"
     }
   ],
@@ -863,6 +863,66 @@
       "impact": 4,
       "watch": "結算、轉倉與基差可能放大盤中／尾盤成交；請與方向性買賣分開解讀。",
       "link": "https://www.taifex.com.tw/"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "FOMC 利率決策（January 25–26）",
+      "scheduledAt": "2027-01-27T03:00+08:00",
+      "category": "貨幣政策",
+      "impact": 5,
+      "watch": "政策利率、SEP／Dot Plot（若有）、記者會語氣與美債殖利率。",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification": "Federal Reserve official calendar / current-year section"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "FOMC 利率決策（January 26–27）",
+      "scheduledAt": "2027-01-28T03:00+08:00",
+      "category": "貨幣政策",
+      "impact": 5,
+      "watch": "政策利率、SEP／Dot Plot（若有）、記者會語氣與美債殖利率。",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification": "Federal Reserve official calendar / current-year section"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "FOMC 利率決策（March 16–17）",
+      "scheduledAt": "2027-03-18T02:00+08:00",
+      "category": "貨幣政策",
+      "impact": 5,
+      "watch": "政策利率、SEP／Dot Plot（若有）、記者會語氣與美債殖利率。",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification": "Federal Reserve official calendar / current-year section"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "FOMC 利率決策（April 27–28）",
+      "scheduledAt": "2027-04-29T02:00+08:00",
+      "category": "貨幣政策",
+      "impact": 5,
+      "watch": "政策利率、SEP／Dot Plot（若有）、記者會語氣與美債殖利率。",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification": "Federal Reserve official calendar / current-year section"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "FOMC 利率決策（June 8–9）",
+      "scheduledAt": "2027-06-10T02:00+08:00",
+      "category": "貨幣政策",
+      "impact": 5,
+      "watch": "政策利率、SEP／Dot Plot（若有）、記者會語氣與美債殖利率。",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification": "Federal Reserve official calendar / current-year section"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "FOMC 利率決策（July 27–28）",
+      "scheduledAt": "2027-07-29T02:00+08:00",
+      "category": "貨幣政策",
+      "impact": 5,
+      "watch": "政策利率、SEP／Dot Plot（若有）、記者會語氣與美債殖利率。",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification": "Federal Reserve official calendar / current-year section"
     }
   ],
   "freshness": [
@@ -940,9 +1000,9 @@
     },
     {
       "name": "US 10Y",
-      "date": "2026-12-30",
-      "state": "latest",
-      "source": "U.S. Treasury"
+      "date": "N/A",
+      "state": "missing",
+      "source": "N/A"
     },
     {
       "name": "Brent",
@@ -987,11 +1047,15 @@
   },
   "diagnostics": {
     "stale": 2,
-    "missing": 0,
+    "missing": 1,
     "globalErrors": [
       {
-        "source": "Federal Reserve FOMC calendar repair",
-        "message": "no validated current-year FOMC section (expected 6-10 meetings)"
+        "source": "U.S. Treasury nominal yields",
+        "message": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "U.S. Treasury real yields",
+        "message": "HTTP Error 404: Not Found"
       }
     ],
     "intelligenceErrors": [],
