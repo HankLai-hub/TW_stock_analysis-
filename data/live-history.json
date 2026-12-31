@@ -139330,5 +139330,210 @@
       ],
       "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
     }
+  },
+  {
+    "schemaVersion": 1,
+    "generatedAt": "2026-12-31T15:48:22+08:00",
+    "runKind": "intraday",
+    "marketPhase": "盤後",
+    "nextExpected": "下一個排程約 2 小時 29 分鐘後",
+    "intradayFeed": {
+      "state": "not_configured",
+      "label": "授權盤中資料源尚未設定",
+      "note": "目前公開網站只顯示可驗證的官方盤後／日資料。"
+    },
+    "metrics": {
+      "taiex": {
+        "value": "39,075.91",
+        "change": "+0.78%",
+        "asOf": "2026-12-30",
+        "state": "official_close",
+        "source": "TWSE"
+      },
+      "otc": {
+        "value": "299.96",
+        "change": "-0.26%",
+        "asOf": "2026-12-30",
+        "state": "official_close",
+        "source": "TPEx"
+      },
+      "turnover": {
+        "value": "4,750 億",
+        "change": "",
+        "asOf": "2026-12-30",
+        "state": "official_close",
+        "source": "TWSE"
+      },
+      "breadth": {
+        "value": "941↑ / 793↓",
+        "change": "平盤 196",
+        "asOf": "2026-12-30",
+        "state": "official_close",
+        "source": "TWSE/TPEx 股票"
+      },
+      "usdTwd": {
+        "value": "33.050",
+        "change": "",
+        "asOf": "2026-12-30",
+        "state": "official_daily",
+        "source": "CBC"
+      },
+      "tx": {
+        "value": "39,205",
+        "change": "+0.32%",
+        "asOf": "2026-12-30",
+        "state": "official_close",
+        "source": "TAIFEX"
+      },
+      "foreignSpot": {
+        "value": "-164.41 億",
+        "change": "上市市場 · 本次抓取未更新",
+        "asOf": "2026-12-30",
+        "state": "stale",
+        "source": "TWSE"
+      },
+      "foreignTx": {
+        "value": "-104,552 口",
+        "change": "多 4,192 / 空 108,744",
+        "asOf": "2026-12-30",
+        "state": "official_afterhours",
+        "source": "TAIFEX"
+      },
+      "putCall": {
+        "value": "成交 73.16%",
+        "change": "OI 45.84%",
+        "asOf": "2026-12-30",
+        "state": "official_afterhours",
+        "source": "TAIFEX"
+      },
+      "margin": {
+        "value": "上市 4,202.69 億",
+        "change": "上櫃 1,948,785 張 · 本次抓取未更新",
+        "asOf": "2026-12-30",
+        "state": "stale",
+        "source": "TWSE / TPEx（不同單位）"
+      }
+    },
+    "errors": [],
+    "sourceStatus": [
+      {
+        "name": "TWSE MI_INDEX",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": ""
+      },
+      {
+        "name": "TWSE turnover",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": ""
+      },
+      {
+        "name": "TWSE stock breadth",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": ""
+      },
+      {
+        "name": "TPEx daily trading index",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": "OpenAPI"
+      },
+      {
+        "name": "TPEx market highlight",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": "OpenAPI close-quotes derived stock breadth"
+      },
+      {
+        "name": "CBC USD/TWD",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": "CBC latest daily closing-rate page"
+      },
+      {
+        "name": "TAIFEX institutional TX",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": "OpenAPI"
+      },
+      {
+        "name": "TAIFEX Put/Call",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": ""
+      },
+      {
+        "name": "TAIFEX TX daily",
+        "state": "ok",
+        "asOf": "2026-12-30",
+        "detail": ""
+      }
+    ],
+    "risk": {
+      "score": 43.6,
+      "label": "偏空",
+      "confidence": 78,
+      "components": [
+        {
+          "name": "TAIEX",
+          "score": 59.4,
+          "weight": 18,
+          "reason": "收盤 +0.78%"
+        },
+        {
+          "name": "櫃買",
+          "score": 47.4,
+          "weight": 12,
+          "reason": "收盤 -0.26%"
+        },
+        {
+          "name": "臺指期",
+          "score": 53.2,
+          "weight": 10,
+          "reason": "TX +0.32%"
+        },
+        {
+          "name": "市場廣度",
+          "score": 54.3,
+          "weight": 20,
+          "reason": "上漲比 54.3%"
+        },
+        {
+          "name": "外資TX",
+          "score": 8.2,
+          "weight": 18,
+          "reason": "-104,552 口"
+        }
+      ],
+      "drivers": [
+        {
+          "name": "外資TX",
+          "direction": "negative",
+          "reason": "-104,552 口",
+          "score": 8.2
+        },
+        {
+          "name": "TAIEX",
+          "direction": "positive",
+          "reason": "收盤 +0.78%",
+          "score": 59.4
+        },
+        {
+          "name": "市場廣度",
+          "direction": "neutral",
+          "reason": "上漲比 54.3%",
+          "score": 54.3
+        },
+        {
+          "name": "臺指期",
+          "direction": "neutral",
+          "reason": "TX +0.32%",
+          "score": 53.2
+        }
+      ],
+      "note": "研究用綜合分數；Put/Call、匯率與槓桿不以單一絕對值機械計分。"
+    }
   }
 ]
